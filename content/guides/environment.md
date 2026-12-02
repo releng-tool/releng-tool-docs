@@ -591,6 +591,17 @@ Flag set if the host is running on a macOS-based platform.
 
 Flag set if the host is running on a Windows-based platform.
 
+(env-releng-input-action)=
+### `RELENG_INPUT_ACTION`
+
+:::{versionadded} 4.4
+:::
+
+Flag set if performing an action that consumes input from arguments.
+
+See also [`RELENG_EXEC`](env-releng-exec) and
+[`RELENG_QUERY`](env-releng-query).
+
 (env-releng-localsrcs)=
 ### `RELENG_LOCALSRCS`
 
@@ -620,6 +631,15 @@ for a run.
 
 See also [`--profile`](arg-profile), [build profile](profile) and
 [passthrough options](tips/passthrough-options).
+
+(env-releng-query)=
+### `RELENG_QUERY`
+
+:::{versionadded} 4.4
+:::
+
+Flag set if performing a [`query`](action-query) or
+[`<pkg>-query`](action-pkg-query) request.
 
 (env-releng-rebuild)=
 ### `RELENG_REBUILD`

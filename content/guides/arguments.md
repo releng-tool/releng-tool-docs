@@ -227,6 +227,20 @@ project when multiple packages have been updated.
 releng-tool punch
 ```
 
+(action-query)=
+### `query ["<query>"]`
+
+:::{versionadded} 4.4
+:::
+
+Invokes a query request for configuration information on the project.
+
+```shell
+releng-tool query
+```
+
+See also [Querying](querying) and the [`libfoo-query`](action-pkg-query) action.
+
 (action-sbom)=
 ### `sbom`
 
@@ -505,6 +519,23 @@ Printed variables will also note whether the variable is known to be set in
 the active configuration/execution context.
 
 See also the [`printvars`](action-printvars) action.
+
+(action-pkg-query)=
+### `<pkg>-query ["<query>"]`
+
+:::{versionadded} 4.4
+:::
+
+Invokes a query request for configuration information based on a specific
+package.
+
+For example, to query the output directory for `libfoo`:
+
+```shell
+releng-tool libfoo-query "{BUILD_OUTPUT_DIR}"
+```
+
+See also [Querying](querying) and the [`query`](action-query) action.
 
 (action-pkg-rebuild)=
 ### `<pkg>-rebuild`

@@ -15,6 +15,7 @@ local-sources-mode
 release-mode
 profile
 network-isolation
+querying
 api-mode
 quirks/quirks
 :::
