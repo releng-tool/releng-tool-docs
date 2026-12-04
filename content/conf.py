@@ -22,8 +22,11 @@ extensions = [
     'myst_parser',
     'sphinx.ext.autodoc',
     'sphinx.ext.napoleon',
+    'sphinx_copybutton',
     'sphinx_inline_tabs',
 ]
+
+copybutton_exclude = '.linenos, .gp, .go'
 
 if any('spelling' in arg for arg in sys.argv):
     extensions.append('sphinxcontrib.spelling')
