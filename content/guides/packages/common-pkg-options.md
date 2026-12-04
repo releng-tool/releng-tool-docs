@@ -45,7 +45,7 @@ See also [`LIBFOO_HOST_PROVIDES`](pkg-opt-host-provides).
 
 A string or list of strings outlining the license information for a package.
 Outlining the license of a package is suggested for users who wish to build a
-software build of materials (SBOM) document or provide a helpful hint to other
+software bill of materials (SBOM) document or provide a helpful hint to other
 developers applicable licenses for a given package.
 It is recommended to use [SPDX registered licenses][spdx-licenses].
 

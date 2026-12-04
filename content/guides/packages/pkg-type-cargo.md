@@ -31,7 +31,7 @@ that is defined inside a releng-tool project, dependencies will be
 automatically [patched][cargo-patch] to use the local package definition.
 
 The following shows the default arguments used in stages and outlines
-configuration options that are available for an Cargo package to set.
+configuration options that are available for a Cargo package to set.
 See also the [Cargo package examples](/examples/examples-cargo). All stages
 are invoked with:
 

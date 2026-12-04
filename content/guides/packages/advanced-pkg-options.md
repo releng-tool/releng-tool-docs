@@ -142,7 +142,7 @@ LIBFOO_DEVMODE_SKIP_INTEGRITY_CHECK = True
 :::
 
 Flag value to indicate that a package should be excluded from any generated
-software build of materials (SBOM).
+software bill of materials (SBOM).
 
 ```python
 LIBFOO_EXCLUDE_SBOM = True

@@ -259,7 +259,7 @@ See also [Querying](querying) and the [`libfoo-query`](action-pkg-query) action.
 :::{versionadded} 0.14
 :::
 
-A request to generate a software build of materials (SBOM) for the project.
+A request to generate a software bill of materials (SBOM) for the project.
 
 ```shell
 releng-tool sbom
@@ -936,7 +936,7 @@ See also [`ROOT_DIR`](env-root-dir).
 :::{versionchanged} 2.4 `rdp-spdx` renamed to `rdf-spdx`.
 :::
 
-The format to use when generating a software build of materials (SBOM).
+The format to use when generating a software bill of materials (SBOM).
 Multiple formats can be provided (comma-separated).
 
 | Type | Value |

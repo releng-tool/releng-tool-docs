@@ -1103,7 +1103,7 @@ that is available for post-processing actions to use.
 :::{versionadded} 1.3
 :::
 
-Defines a list of generated software build of materials (SBOM) files at the
+Defines a list of generated software bill of materials (SBOM) files at the
 end of package processing that is available for post-processing actions
 to use.
 

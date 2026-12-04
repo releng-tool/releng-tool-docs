@@ -4,5 +4,4 @@
 :::
 
 Provides a means to pass definitions into the installation process. This
-option can is defined as a dictionary of string pairs. This field is
-optional.
+option is defined as a dictionary of string pairs. This field is optional.
