@@ -83,7 +83,7 @@ populated:
 
 - [`query ["<query>"]`](action-query)
 - [`<pkg>-exec "<cmd>"`](action-pkg-exec)
-- [`query ["<query>"]`](action-query)
+- [`<pkg>-query ["<query>"]`](action-pkg-query)
 
 This is to prevent conflicts between project-specific argument processing and
 action-specific features.
