@@ -29,7 +29,7 @@ releng_config(
 
 ## See also
 
-- [Git `ls-remote` option][][git-ls-remote]
+- [Git `ls-remote` option][git-ls-remote]
 - [Git init's `--object-format` option][git--object-format]
 - [](quirks)
 
