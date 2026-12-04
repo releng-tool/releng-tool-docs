@@ -11,13 +11,13 @@ information ([`LIBFOO_LICENSE_FILES`](pkg-opt-license-files)) is will be
 populated into a single license document. If a developer defines the
 [`license_header`](conf-license-header) configuration, the generated
 document will be prefixed with the header content. For example, developers
-can create a new license header file `assets/license-header.tpl` in the
+can create a new license header file `assets/license-header.txt` in the
 project folder:
 
 ```
 └── my-releng-tool-project/
     ├── assets/
-    │   └── license-header.tpl        <----
+    │   └── license-header.txt        <----
     ├── package/
     │   └── ...
     └── releng-tool.rt
@@ -26,12 +26,10 @@ project folder:
 Which then `releng-tool.rt` can be configured to use the header contents:
 
 ```python
-import os
-
-... (other configuration options)
-
-license_header_file = ROOT_DIR / 'assets' / 'license-header.tpl'
-license_header = license_header_file.read_text()
+releng_config(
+    ...
+    license_header=(ROOT_DIR / 'assets' / 'license-header.txt').read_text(),
+)
 ```
 
 Licenses for a project are generated before the
