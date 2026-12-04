@@ -66,7 +66,7 @@ script (if exists) `releng-configure.rt` will be loaded from the root of the
 package's contents.
 
 ```python
-LIBFOO_REMOTE_CONFIG = True
+LIBFOO_REMOTE_SCRIPTS = True
 ```
 
 See also

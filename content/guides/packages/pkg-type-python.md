@@ -255,7 +255,7 @@ For example, to explicitly build POSIX executable scripts, the following
 configuration can be defined:
 
 ```python
-LIBFOO_PYTHON_INSTALLER_SCHEME = 'posix'
+LIBFOO_PYTHON_INSTALLER_LAUNCHER_KIND = 'posix'
 ```
 
 (pkg-opt-python-installer-scheme)=

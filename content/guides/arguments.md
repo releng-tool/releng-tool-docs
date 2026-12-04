@@ -601,7 +601,7 @@ understand this action's effect.
 Force a re-configuration of a specific package.
 
 ```shell
-releng-tool <pkg>-rebuild-reconfigure
+releng-tool <pkg>-reconfigure
 ```
 
 Once a package has been configured, the package will not attempt to

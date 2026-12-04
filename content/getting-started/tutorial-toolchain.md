@@ -105,7 +105,7 @@ MY_TOOLCHAIN_CONF_ENV = {
     'CC': f'{MY_TOOLCHAIN_ROOT}/bin/aarch64-linux-gcc',
     'CXX': f'{MY_TOOLCHAIN_ROOT}/bin/aarch64-linux-g++',
     'CFLAGS': f'--sysroot={MY_TOOLCHAIN_SYSROOT} -I${{STAGING_INCLUDE_DIR}}',
-    'CXXLAGS': f'--sysroot={MY_TOOLCHAIN_SYSROOT} -I${{STAGING_INCLUDE_DIR}}',
+    'CXXFLAGS': f'--sysroot={MY_TOOLCHAIN_SYSROOT} -I${{STAGING_INCLUDE_DIR}}',
     'LDFLAGS': f'--sysroot={MY_TOOLCHAIN_SYSROOT} -L${{STAGING_LIB_DIR}}',
     # configure pkg-config to use staging directory
     'PKG_CONFIG_DIR': '',

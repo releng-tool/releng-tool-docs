@@ -35,7 +35,7 @@ project checked out alongside a checked out extension in a folder named
 system path using the following:
 
 ```python
-releng_register_path(ROOT_DIR.parent / 'my-awesome-extension')
+releng_register_python_path(ROOT_DIR.parent / 'my-awesome-extension')
 ```
 
 While the ability to load extensions is supported, capabilities provided by

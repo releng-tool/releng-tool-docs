@@ -91,7 +91,7 @@ invoke the following commands:
 releng-tool <version>
 ```
 
-Using `dosas`:
+Using `doas`:
 ```shell-session
 $ doas apk add pipx
 $ doas pipx install --global releng-tool
