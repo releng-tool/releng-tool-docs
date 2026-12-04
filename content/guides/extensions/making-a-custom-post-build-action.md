@@ -42,8 +42,7 @@ extension implementation. For the `__init__.py` file, add the following
 contents:
 
 ```python
-import os
-import shutil
+from releng_tool import releng_copy
 
 def releng_setup(app):
     app.connect('post-build-finished', my_awesome_postbuild_handler)
@@ -64,17 +63,15 @@ To test that the post-build event is triggered, use an existing releng-tool
 project and register this new example extension into the releng-tool process:
 
 ```python
-import os
-import sys
-
-...
-
-extensions = [
-    'my_awesome_extension',
-]
+releng_config(
+    ...
+    extensions=[
+        'my_awesome_extension',
+    ],
+)
 
 # add local extension path into system path
-releng_register_path(ROOT_DIR.parent / 'my-awesome-extension')
+releng_register_python_path(ROOT_DIR.parent / 'my-awesome-extension')
 ```
 
 When running releng-tool, the following message should be printed at the end of
@@ -95,10 +92,10 @@ Update the extension with the following:
 ```python
 def my_awesome_postbuild_handler(env):
     # find the NOTICE PDF document
-    notice_pdf = ROOT_DIR / 'assets' / 'NOTICE.pdf'
+    notice_pdf = env['ROOT_DIR'] / 'assets' / 'NOTICE.pdf'
 
     # copy this file into the target directory
-    target = TARGET_DIR / 'NOTICE.pdf'
+    target = env['TARGET_DIR'] / 'NOTICE.pdf'
     releng_copy(notice_pdf, target)
 ```
 

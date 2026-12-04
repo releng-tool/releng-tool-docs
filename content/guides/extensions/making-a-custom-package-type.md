@@ -98,17 +98,15 @@ existing releng-tool project and register this new example extension into
 the releng-tool process:
 
 ```python
-import os
-import sys
-
-...
-
-extensions = [
-    'my_awesome_extension',
-]
+releng_config(
+    ...
+    extensions=[
+        'my_awesome_extension',
+    ],
+)
 
 # add local extension path into system path
-releng_register_path(ROOT_DIR.parent / 'my-awesome-extension')
+releng_register_python_path(ROOT_DIR.parent / 'my-awesome-extension')
 ```
 
 Next, we will create/update a package which will use this new type. For
