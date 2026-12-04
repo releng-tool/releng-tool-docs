@@ -274,6 +274,8 @@ Configuration options parsed by releng-tool for a package definition:
 [`LIBFOO_FORCE_REVISION`](pkg-opt-force-revision) = '&lt;revision&gt;'
 [`LIBFOO_GIT_CONFIG`](pkg-opt-git-config) = {'FOO': 'BAR'}
 [`LIBFOO_GIT_DEPTH`](pkg-opt-git-depth) = int # &gt;= 0
+[`LIBFOO_GIT_OBJECT_FORMAT`](pkg-opt-git-object-format) = '&lt;format&gt;'
+&nbsp;&nbsp;└── sha1, sha256
 [`LIBFOO_GIT_REFSPECS`](pkg-opt-git-refspecs) = ['&lt;refspec&gt;'] # e.g. pull
 [`LIBFOO_GIT_SUBMODULES`](pkg-opt-git-submodules) = bool
 [`LIBFOO_GIT_VERIFY_REVISION`](pkg-opt-git-verify-revision) = bool

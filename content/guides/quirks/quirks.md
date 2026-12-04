@@ -56,6 +56,7 @@ releng.disable_remote_configs <quirk-disable_remote_configs>
 releng.disable_remote_scripts <quirk-disable_remote_scripts>
 releng.disable_verbose_patch <quirk-disable_verbose_patch>
 releng.git.no_depth <quirk-git-no_depth>
+releng.git.no_object_format <quirk-git-no_object_format>
 releng.git.no_quick_fetch <quirk-git-no_quick_fetch>
 releng.git.replicate_cache <quirk-git-replicate_cache>
 releng.ignore_failed_extensions <quirk-ignore_failed_extensions>

@@ -327,6 +327,24 @@ LIBFOO_GIT_DEPTH = 0
 See also [`LIBFOO_GIT_REFSPECS`](pkg-opt-git-refspecs) and
 [configuration quirks](/guides/quirks/quirks).
 
+(pkg-opt-git-object-format)=
+## `LIBFOO_GIT_OBJECT_FORMAT`
+
+:::{versionadded} 4.4
+:::
+
+Explicitly configure which object format to use when interacting with a
+configured Git site. By default, origins are queried for a reported object
+format for a package. This will be used when preparing a local Git cache for
+a package before fetching.
+
+If users wish to explicitly configure the object format to use for a local
+repository, this configuration may be set.
+
+```python
+LIBFOO_GIT_OBJECT_FORMAT = 'sha256'
+```
+
 (pkg-opt-git-refspecs)=
 ## `LIBFOO_GIT_REFSPECS`
 
