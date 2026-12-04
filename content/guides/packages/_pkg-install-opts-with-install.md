@@ -15,9 +15,11 @@ LIBFOO_INSTALL_OPTS = {
     # adds "--option value" to the command
     '--option': 'value',
 }
+```
 
-# (or)
+Or:
 
+```python
 LIBFOO_INSTALL_OPTS = [
     # include the "install" target to the command
     'install',

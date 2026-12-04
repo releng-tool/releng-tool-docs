@@ -221,9 +221,11 @@ LIBFOO_FETCH_OPTS = {
     # adds "--option value" to the command
     '--option': 'value',
 }
+```
 
-# (or)
+Or:
 
+```python
 LIBFOO_FETCH_OPTS = [
     # adds "--some-option" to the command
     '--some-option',
@@ -415,9 +417,11 @@ not available at the start of a run.
 
 ```python
 LIBFOO_HOST_PROVIDES = 'some-tool'
+```
 
-# (or)
+Or:
 
+```python
 LIBFOO_HOST_PROVIDES = [
     'tool-a',
     'tool-b',

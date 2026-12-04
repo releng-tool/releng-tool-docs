@@ -15,9 +15,11 @@ LIBFOO_BUILD_OPTS = {
     # adds "--flag" to the command
     '--flag': '',
 }
+```
 
-# (or)
+Or:
 
+```python
 LIBFOO_BUILD_OPTS = [
     # adds "--some-option" to the command
     '--some-option',

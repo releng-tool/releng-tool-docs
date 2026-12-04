@@ -198,7 +198,11 @@ applicable force-revision variables for a project:
 
 ```shell
 releng-tool printvars | grep FORCE_REVISION
- (or)
+```
+
+Or:
+
+```shell
 releng-tool printvars | findstr FORCE_REVISION
 ```
 :::

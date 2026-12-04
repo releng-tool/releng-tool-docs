@@ -40,11 +40,19 @@ releng_config(
 
 Multiple profile tags can be provided as well:
 
-```
+```none
 releng-tool --profile awesome-mode --profile another-example
- (or)
+```
+
+Or:
+
+```none
 releng-tool --profile awesome-mode,another-example
- (or)
+```
+
+Or:
+
+```none
 releng-tool --profile "awesome-mode;another-example"
 ```
 

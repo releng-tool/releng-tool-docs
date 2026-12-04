@@ -27,7 +27,11 @@ of the following can be used:
 
 ```none
 releng-tool query "{LIBFOO_BUILD_OUTPUT_DIR}"
- (or)
+```
+
+Or:
+
+```none
 releng-tool libfoo-query "{BUILD_OUTPUT_DIR}"
 ```
 

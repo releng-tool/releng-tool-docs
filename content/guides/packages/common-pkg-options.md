@@ -56,13 +56,13 @@ LIBFOO_LICENSE = [
 ]
 ```
 
-or
+Or:
 
 ```python
 LIBFOO_LICENSE = 'GPL-2.0-or-later WITH Bison-exception-2.2'
 ```
 
-or
+Or:
 
 ```python
 LIBFOO_LICENSE = 'LicenseRef-MyCompanyLicense'
@@ -84,7 +84,7 @@ LIBFOO_LICENSE_FILES = [
 ]
 ```
 
-or
+Or:
 
 ```python
 LIBFOO_LICENSE_FILES = 'LICENSE'

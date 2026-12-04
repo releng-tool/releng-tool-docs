@@ -21,7 +21,11 @@ prefixed with a `brz+` value. A site can be defined as follows:
 
 ```python
 LIBFOO_SITE = 'brz+https://example.com/project/trunk'
-# (or)
+```
+
+Or:
+
+```python
 LIBFOO_SITE = 'brz+lp:<project>'
 ```
 
@@ -103,7 +107,11 @@ Site type dedicated for accepting a file uniform resource identifier
 
 ```python
 LIBFOO_SITE = 'file:///mnt/share/libfoo.tgz'
-# (or)
+```
+
+Or:
+
+```python
 LIBFOO_SITE = 'file+/mnt/share/libfoo.tgz'
 ```
 
@@ -116,7 +124,11 @@ as follows:
 
 ```python
 LIBFOO_SITE = 'https://example.com/libfoo.git'
-# (or)
+```
+
+Or:
+
+```python
 LIBFOO_SITE = 'git+git@example.com:base/libfoo.git'
 ```
 
@@ -184,7 +196,11 @@ a `lore+` or `lore://` value. A site can be defined as follows:
 
 ```python
 LIBFOO_SITE = 'lore://lore.example.org:30000'
-# (or)
+```
+
+Or:
+
+```python
 LIBFOO_SITE = 'lore+urc://sources.example.org'
 ```
 
@@ -262,7 +278,11 @@ an `perforce+` value. A site can be defined as follows:
 
 ```python
 LIBFOO_SITE = 'perforce+srcs.example.com:1666 //base/libfoo/main'
-# (or)
+```
+
+Or:
+
+```python
 LIBFOO_SITE = 'perforce+guest@tcp4:perforce.example.org:1666 //guest/libfoo'
 ```
 

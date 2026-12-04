@@ -53,7 +53,11 @@ an environment is configured to use the `develop` development mode:
 
 ```shell-session
 $ releng-tool --development develop
- (or)
+```
+
+Or:
+
+```shell-session
 $ releng-tool -D develop
 ```
 

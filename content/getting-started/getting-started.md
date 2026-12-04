@@ -22,7 +22,11 @@ the two commands shown below can be considered equivalent:
 
 ```text
 releng-tool --version
- (or)
+```
+
+Or:
+
+```text
 python -m releng-tool --version
 ```
 
