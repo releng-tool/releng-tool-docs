@@ -277,11 +277,6 @@ releng_config(
 (conf-revisions)=
 ### `revisions`
 
-:::{note}
-Users are encouraged to use [`LIBFOO_VERSION`](pkg-opt-version) or
-[`LIBFOO_REVISION`](pkg-opt-revision) over this option.
-:::
-
 :::{versionadded} 2.8
 :::
 
