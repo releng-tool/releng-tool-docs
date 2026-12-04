@@ -399,6 +399,7 @@ Quirk options used by releng-tool:
 [`releng.disable_prerequisites_check`](quirk-releng.disable_prerequisites_check)
 [`releng.disable_verbose_patch`](quirk-releng.disable_verbose_patch)
 [`releng.git.no_depth`](quirk-releng.git.no_depth)
+[`releng.git.no_object_format`](quirk-releng.git.no_object_format)
 [`releng.git.no_quick_fetch`](quirk-releng.git.no_quick_fetch)
 [`releng.git.replicate_cache`](quirk-releng.git.replicate_cache)
 [`releng.ignore_failed_extensions`](quirk-releng.ignore_failed_extensions)
