@@ -179,6 +179,18 @@ releng-tool patch
 
 See also [Patching](patching) and the [`<pkg>-patch`](action-pkg-patch) action.
 
+(action-prerequisites)=
+### `prerequisites`
+
+:::{versionadded} 4.4
+:::
+
+Perform only prerequisites checks.
+
+```shell
+releng-tool prerequisites
+```
+
 (action-printpkgs)=
 ### `printpkgs`
 
