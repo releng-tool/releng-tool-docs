@@ -316,8 +316,6 @@ Configuration options parsed by releng-tool for a package definition:
 [`LIBFOO_PYTHON_INTERPRETER`](pkg-opt-python-interpreter) = '&lt;path&gt;'
 [`LIBFOO_PYTHON_SETUP_TYPE`](pkg-opt-python-setup-type) = '&lt;setup-type&gt;'
 &nbsp;&nbsp;└── distutils, setuptools, flit, hatch, pdm, pep517, poetry
-[`LIBFOO_REMOTE_CONFIG`](pkg-opt-remote-config) = bool   *(deprecated)*
-[`LIBFOO_REMOTE_SCRIPTS`](pkg-opt-remote-scripts) = bool   *(deprecated)*
 [`LIBFOO_REVISION`](pkg-opt-revision) = '&lt;revision&gt;'
 [`LIBFOO_SCONS_NOINSTALL`](pkg-opt-scons-noinstall) = bool
 [`LIBFOO_SITE`](pkg-opt-site) = '&lt;site&gt;'
@@ -398,8 +396,6 @@ Quirk options used by releng-tool:
 [`releng.cmake.disable_export_compile_commands`](quirk-releng.cmake.disable_export_compile_commands)
 [`releng.disable_devmode_ignore_cache`](quirk-releng.disable_devmode_ignore_cache)
 [`releng.disable_prerequisites_check`](quirk-releng.disable_prerequisites_check)
-[`releng.disable_remote_configs`](quirk-releng.disable_remote_configs)
-[`releng.disable_remote_scripts`](quirk-releng.disable_remote_scripts)
 [`releng.disable_verbose_patch`](quirk-releng.disable_verbose_patch)
 [`releng.git.no_depth`](quirk-releng.git.no_depth)
 [`releng.git.no_quick_fetch`](quirk-releng.git.no_quick_fetch)

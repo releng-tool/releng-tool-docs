@@ -52,8 +52,6 @@ releng.cmake.disable_direct_includes <quirk-cmake-disable_direct_includes>
 releng.cmake.disable_export_compile_commands <quirk-cmake-disable_export_compile_commands>
 releng.disable_devmode_ignore_cache <quirk-disable_devmode_ignore_cache>
 releng.disable_prerequisites_check <quirk-disable_prerequisites_check>
-releng.disable_remote_configs <quirk-disable_remote_configs>
-releng.disable_remote_scripts <quirk-disable_remote_scripts>
 releng.disable_verbose_patch <quirk-disable_verbose_patch>
 releng.git.no_depth <quirk-git-no_depth>
 releng.git.no_object_format <quirk-git-no_object_format>
