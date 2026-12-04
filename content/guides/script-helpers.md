@@ -78,9 +78,15 @@ Variable no longer populated when [`action-pkg-exec`](action-pkg-exec) is set.
 :::
 
 ```{note}
-When using [`<pkg>-exec "<cmd>"`](action-pkg-exec), the `releng_args` variable
-will not be populated. This is to prevent conflicts from project-specific
-argument processing and package-specific run arguments.
+When using the following actions, the `releng_args` variable will not be
+populated:
+
+- [`query ["<query>"]`](action-query)
+- [`<pkg>-exec "<cmd>"`](action-pkg-exec)
+- [`query ["<query>"]`](action-query)
+
+This is to prevent conflicts between project-specific argument processing and
+action-specific features.
 ```
 
 A list of arguments forwarded into a releng-tool invoke. If a caller uses
