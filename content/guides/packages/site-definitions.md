@@ -274,7 +274,7 @@ LIBFOO_SITE = 'hg+https://hg.example.org/repo/hello'
 :::
 
 To define a Perforce-based location, the site value must be prefixed with
-an `perforce+` value. A site can be defined as follows:
+a `perforce+` value. A site can be defined as follows:
 
 ```python
 LIBFOO_SITE = 'perforce+srcs.example.com:1666 //base/libfoo/main'

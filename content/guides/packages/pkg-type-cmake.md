@@ -59,7 +59,7 @@ endif()
 ```
 
 The following shows the default arguments used in stages and outlines
-configuration options that are available for an CMake package to set.
+configuration options that are available for a CMake package to set.
 See also the [CMake package examples](/examples/examples-cmake). All stages
 are invoked with a [`PKG_BUILD_DIR`](env-pkg-build-dir) working directory.
 

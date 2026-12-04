@@ -15,7 +15,7 @@ type:
 | `host`               | The host directory.
 | `images`             | The images directory.
 | `staging`            | The staging area.
-| `staging_and_target` | Both the staging an target area.
+| `staging_and_target` | Both the staging and target area.
 | `target`             | The target area.
 
 The default installation type is `target`.

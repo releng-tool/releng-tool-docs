@@ -3,7 +3,7 @@
 # Quirk `releng.git.no_depth`
 
 releng-tool may use the [`--depth`][git--depth] option for Git-based packages
-to to perform shallow checkouts to improve fetch performance. If a user does
+to perform shallow checkouts to improve fetch performance. If a user does
 not want to perform shallow checkouts, the `releng.git.no_depth` quirk may be
 used. For example, using the command line:
 

@@ -1,6 +1,6 @@
 # Profile
 
-A build profile provide a way to support tailoring the execution of a
+A build profile provides a way to support tailoring the execution of a
 releng-tool run for select project requirements. A user can define a profile tag
 to enable by providing a [`--profile` argument](arg-profile). A profile tag can
 then be read by a project's configuration or various package stages to

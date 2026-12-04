@@ -5,7 +5,7 @@
 # Tutorial "An SDL example"
 
 ```{note}
-The goal of this tutorial is to show an example of C-based project, which
+The goal of this tutorial is to show an example of a C-based project, which
 is built using a host's pre-installed tools (compilers, etc.). The sample
 application created will be run on the host system to show the results of
 a build. Typically, a project would configure/use toolchains to build
@@ -97,7 +97,7 @@ Finally, the following shows an example of a patch scenario. For v2.28 SDL's
 CMake projects, the library's implementation has trouble when the
 installation prefix is empty (which releng-tool may set in Windows
 environments). To help fix the CMake definition, we want to patch it before
-running a configuration script. Along side the package definition, create
+running a configuration script. Alongside the package definition, create
 a patch
 [`001-empty-prefix-support.patch`](assets/sdl/001-empty-prefix-support.patch)
 with the following contents:

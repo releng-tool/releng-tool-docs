@@ -1,13 +1,13 @@
 # Licenses
 
-A releng-tool project can defined multiple packages, each with the
+A releng-tool project can define multiple packages, each with the
 possibility of having multiple licenses associated with them. Each project
 may vary: some may have only proprietary sources and may not care about
 tracking this information, some may only use open source software and
 require to populate license information for a final package, or a mix.
 
 When license information is populated for a project, each project's license
-information ([`LIBFOO_LICENSE_FILES`](pkg-opt-license-files)) is will be
+information ([`LIBFOO_LICENSE_FILES`](pkg-opt-license-files)) will be
 populated into a single license document. If a developer defines the
 [`license_header`](conf-license-header) configuration, the generated
 document will be prefixed with the header content. For example, developers

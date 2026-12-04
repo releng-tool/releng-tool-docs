@@ -58,7 +58,7 @@ $ releng-tool
 ...
 ```
 
-No fetching may occur since package contents may already be stored in the
+Fetching may be skipped since package contents may already be stored in the
 existing `dl/` and `cache/` folders.
 
 A problem a user may experience is if they wish to re-acquire sources from
@@ -86,7 +86,7 @@ releng-tool distclean
 ```
 
 This will ensure all downloaded files, cached content, etc. are removed
-from the local system, ensuring a next-build to download fresh sources.
+from the local system, ensuring the next build downloads fresh sources.
 
 ## Full fetching
 
@@ -119,7 +119,7 @@ LIBFOO_REVISION = 'v1.0'
 ```
 
 A cache of the `v1.0` tag will be fetched and stored locally. If a package
-is cleaned and rebuilt again, releng-tool will referred to the locally
+is cleaned and rebuilt again, releng-tool will refer to the locally
 cached tag. In the event that the remote site changes the tag location,
 clean builds will not be using the most recent tag location. If a user
 knows the reference for a site has been updated, they can explicitly
@@ -143,7 +143,7 @@ again. For example:
 LIBFOO_SITE = 'https://example.com/libfoo-1.0.tgz'
 ```
 
-The archive `libfoo-1.0.tgz` will be locally store and used in future
+The archive `libfoo-1.0.tgz` will be locally stored and used in future
 builds. In the event where a site's archive is known to have been changed,
 a user can force re-fetch these artifacts by using the
 [`<pkg>-fetch`](action-pkg-fetch) action along with the
@@ -169,7 +169,7 @@ LIBFOO_DEVMODE_REVISION = 'main'
 ```
 
 With the above configuration, if a builder cleans and rebuilds the project,
-the originally cache of `main` would still be used, even if `main` has new
+the original cache of `main` would still be used, even if `main` has new
 updates on the remote branch:
 
 ```shell-session

@@ -44,7 +44,7 @@ liba
 liba.hash
 ```
 
-With be applied in the following order:
+Will be applied in the following order:
 
 1. `0001-accept-linker-flags.patch`
 2. `0002-correct-output-path.patch`
@@ -77,7 +77,7 @@ LIBFOO_IGNORE_PATCHES = True
 ```
 
 An alternative to using patch files is supported via a patch script. Similar
-to [script-based packages](packages/pkg-type-script), all package can opt for
+to [script-based packages](packages/pkg-type-script), all packages can opt for
 using a Python-based `<package>-patch.rt` script.
 
 For example, a `libfoo` package could have the following patch file:

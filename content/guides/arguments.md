@@ -690,7 +690,7 @@ See also [`RELENG_ASSETS_DIR`](env-releng-assets-dir).
 :::
 
 Allows providing a build identifier passthrough option which projects may
-utilize for identify a given releng-tool run.
+utilize to identify a given releng-tool run.
 
 ```none
 releng-tool --build-id=123
@@ -706,7 +706,7 @@ See also [`RELENG_BUILD_ID`](env-releng-build-id) and
 :::
 
 Allows providing a build variant passthrough option which projects may utilize
-for identify a variant build.
+to identify a variant build.
 
 ```none
 releng-tool --build-variant=extended
@@ -849,7 +849,7 @@ running environment.
 :::{versionadded} 2.0
 :::
 
-Only fetch [external](pkg-opt-external) projects with configured mirror.
+Only fetch [external](pkg-opt-external) projects with a configured mirror.
 
 When releng-tool is fetching sources with [`url_mirror`](conf-url-mirror)
 configured, package downloads will be first attempted on the mirror before
@@ -989,15 +989,15 @@ Treat warnings from releng-tool as errors.
 :::{versionadded} 0.12
 :::
 
-Users can override a select set of variables by defining them in the command
+Users can override a select set of variables by defining them in command
 line arguments. For example, consider a project that defines a `libfoo`
-package with a version `1.0`:
+package with version `1.0`:
 
 ```python
 LIBFOO_VERSION = '1.0'
 ```
 
-If a user wants to override this a run with `1.1`, the following can be used:
+If a user wants to override a run with `1.1`, the following can be used:
 
 ```none
 releng-tool LIBFOO_VERSION=1.1

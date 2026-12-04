@@ -57,5 +57,5 @@ releng-tool lint
 
 This should allow developers to maintain a working CI pipeline that may lint
 their project configurations while still utilizing newer versions of
-releng-tool. Developers can bump to newer link-check versions when they are
+releng-tool. Developers can bump to newer lint-check versions when they are
 ready to handle new checks that may be introduced.

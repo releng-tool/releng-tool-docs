@@ -54,7 +54,7 @@ XMAKE_CONFIGDIR=<BUILD_OUTPUT_DIR>
 XMAKE_GLOBALDIR=<BUILD_BASE_DIR>/.releng-tool-xmake-global
 ```
 
-The mode/build type can configured by
+The mode/build type can be configured by
 [`LIBFOO_XMAKE_BUILD_TYPE`](pkg-opt-xmake-build-type). If no mode is
 configured, the `--mode` argument will not be used.
 

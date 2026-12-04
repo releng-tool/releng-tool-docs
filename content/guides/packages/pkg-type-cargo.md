@@ -47,7 +47,7 @@ are invoked with:
     -------------------
 ```
 
-Cargo package do not have a configuration stage.
+Cargo packages do not have a configuration stage.
 ````
 
 ````{tab} Build

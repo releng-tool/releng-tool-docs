@@ -1,6 +1,6 @@
 # Tutorials
 
-The following is a series of tutorials which helps covers the basic
+The following is a series of tutorials which helps cover the basic
 concepts of releng-tool, as well more advanced use cases.
 
 :::{toctree}

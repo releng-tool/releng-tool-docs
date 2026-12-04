@@ -29,7 +29,7 @@ file when operating in [development mode](/guides/development-mode).
 In most cases, users want to take advantage of cached sources to prevent
 having to re-fetch the same content again between builds. However, some
 packages may be configured in a way where their request for a package's
-contents varies from a fresh stage. For example, when pulling from a
+contents vary from a fresh stage. For example, when pulling from a
 branch, releng-tool will not attempt to re-fetch from a site since a
 cached content has already been fetched. If a developer configures a
 package to use a revision value with dynamic content, they may wish to use
@@ -313,7 +313,7 @@ LIBFOO_GIT_CONFIG = {
 
 Limit fetching for a Git-based source to the specified number of commits. The
 value provided will be used with the [`--depth`][git--depth] argument. By
-default, the depth will be set to a value of `1`. If a developer wishes use
+default, the depth will be set to a value of `1`. If a developer wishes to
 fetch all commits from all refspecs, a developer can specify a value of `0`.
 
 While the default depth is a value of `1`, an exception is made when the depth
@@ -353,9 +353,9 @@ LIBFOO_GIT_OBJECT_FORMAT = 'sha256'
 :::{versionadded} 0.4
 :::
 
-List of addition refspecs to fetch when using a `git` VCS type. By default,
+List of additional refspecs to fetch when using a `git` VCS type. By default,
 a Git fetch request will acquire all `heads` and `tags` refspecs. If a
-developer wishes use revisions from different refspecs (for example, a pull
+developer wishes to use revisions from different refspecs (for example, a pull
 request), a developer can specify the additional refspecs to acquire when
 fetching.
 
@@ -560,11 +560,11 @@ default, this option is disabled with a value of `False`.
 Flag whether this package should only be used when running in a
 [development mode](/guides/development-mode). Typically, packages that are
 registered in the releng-tool pipeline will get processed for a build. If a
-developer wishes to introduced a new package that is aimed for development,
+developer wishes to introduce a new package that is aimed for development,
 they may use various conditionals to avoid enabling a package in the main
 pipeline.
 
-This option aims to make a developers life a bit more flexible by allow a
+This option aims to make a developers life a bit more flexible by allowing a
 package to be excluded even if registered in the package chain. This can
 allow a project to easily prepare for a future package integration with a
 single flag until the primary build is ready to enable the new package. By

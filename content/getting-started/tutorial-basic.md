@@ -100,7 +100,7 @@ generating license information...
 (success) completed (0:00:01)
 ```
 
-This above output shows that the `liba` stages are invoke followed by
+This above output shows that the `liba` stages are invoked followed by
 `program-b` stages. For the build stage in each package, each respective
 package script has been invoked. While this example only prints a message,
 more elaborate scripts can be made to handle a package's source to build.

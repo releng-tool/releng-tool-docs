@@ -279,7 +279,7 @@ If not already installed, download the most recent version of [Python][python]:
 > <https://www.python.org/downloads/>
 
 When invoking the installer, it is recommended to select the option to
-"Add Python to PATH". However, users can explicitly invoked Python from
+"Add Python to PATH". However, users can explicitly invoke Python from
 an absolute path (the remainder of these steps will assume Python is
 available in the path).
 

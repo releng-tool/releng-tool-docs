@@ -11,7 +11,7 @@
   [`releng-tool <pkg>-rebuild`](action-pkg-rebuild),
   [`releng-tool <pkg>-reconfigure`](action-pkg-reconfigure),
   [`releng-tool <pkg>-reinstall`](action-pkg-reinstall)).
-- Users can also invoke [`releng-tool punch`](action-punch) for force
+- Users can also invoke [`releng-tool punch`](action-punch) to force
   re-trigger all package stages.
 
 ## Details

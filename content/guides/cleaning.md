@@ -17,7 +17,7 @@ The following cleaning-related actions are supported:
 - [`mrproper`](action-mrproper)
 - [`distclean`](action-distclean)
 
-The list is order of how much cleaning is performed.
+The list is ordered by how much cleaning is performed.
 
 Cleaning operations will remove files based off the configured root and output
 directory. If an output directory is provided (i.e. `--out-dir <dir>`)

@@ -63,7 +63,7 @@ generating license information...
 ```
 
 On a successful execution, it is most likely that the releng-tool process
-will have an asset (or multiple) generated into a `images/` location. It is
+will have an asset (or multiple) generated into an `images/` location. It is
 up to the developer of a releng-tool project to decide how content is packaged
 and where generated files will be stored.
 

@@ -16,7 +16,7 @@ LIBFOO_CONF_DEFS = {
 }
 ```
 
-However, if multiple packages have issues, developers may utilizes this quirk
+However, if multiple packages have issues, developers may utilize this quirk
 to disable this feature. The feature can be disabled using the
 `releng.cmake.disable_export_compile_commands` quirk using the command line:
 

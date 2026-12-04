@@ -115,7 +115,7 @@ See also [modern versus classic configurations](conf-modern-v-classic).
 
 ## Environment variables
 
-Environment (and script) variables available to context's invoked by
+Environment (and script) variables available to contexts invoked by
 releng-tool (may vary per context):
 
 ```{parsed-literal}

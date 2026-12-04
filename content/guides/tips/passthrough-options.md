@@ -34,7 +34,7 @@ in both the script environment and executed calls with a value of `123`.
 
 When operating in a common CI context (e.g. Jenkins), the `RELENG_BUILD_ID`
 value will be pre-populated with a respective build identifier (if not
-explicitly set). The following table outlines supported tool checks. A
+explicitly set). The following table outlines supported tool checks. An
 environment variable is used to detect if running in a CI context. If a CI
 context is detected, a respective environment variable will be parsed for
 a build identifier.

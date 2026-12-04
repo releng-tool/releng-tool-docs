@@ -58,7 +58,7 @@ Not all packages will fetch content (e.g. placeholder packages).
 
 In most cases, the extraction phase will process archives (e.g. `.tar.gz`,
 `.zip`, etc.) and place their contents into a package's build working
-directory. Implementation will vary for fetching implementation which stores
+directory. Implementation will vary for fetching logic which stores
 content into a cache directory. For example, [Git][git] and
 [Mercurial][mercurial] sources have their own extraction implementations to
 pull content from their respective distributed file systems into a package's

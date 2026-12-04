@@ -276,7 +276,7 @@ For example, for a package `test` with a version set (e.g.
 <root>/build/test-1.0
 ```
 
-If [`PKG_VERSION`](env-pkg-version) is not configure, the package build
+If [`PKG_VERSION`](env-pkg-version) is not configured, the package build
 directory may be:
 
 ```none
@@ -319,7 +319,7 @@ See also [`PKG_BUILD_DIR`](env-pkg-build-dir).
 The location of the cache directory for a package. If a package defines
 a fetch from a repository which can be locally cached, this cache
 directory represents the location where the local cache of content will
-be held. For example, if a provide defines a Git-based site, a local
+be held. For example, if a package defines a Git-based site, a local
 cache of the Git repository will be stored in this location. Typically,
 packages should not need to operate on the cache directory except for
 advanced cases.
@@ -485,7 +485,7 @@ directory may be as follows:
 :::
 
 The build identifier, if provided, is a passthrough option which projects may
-utilize for identify a given releng-tool run.
+utilize to identify a given releng-tool run.
 
 This is set when the [`--build-id` argument](arg-build-id) or the
 `RELENG_BUILD_ID` environment variable is configured.
@@ -499,7 +499,7 @@ See also [passthrough options](tips/passthrough-options).
 :::
 
 The build variant, if provided, is a passthrough option which projects may
-utilize for identify a variant build.
+utilize to identify a variant build.
 
 This is set when the [`--build-variant` argument](arg-build-variant) or the
 `RELENG_BUILD_VARIANT` environment variable is configured.
@@ -990,8 +990,8 @@ the package's definition directory:
 
 The directory for where a defined package's build output will be stored.
 
-This location is a path is a folder inside the project's `output/build`
-directory. The name is typically a combination of the package's name and
+This location is a folder inside the project's `output/build` directory.
+The name is typically a combination of the package's name and
 version (e.g. `libfoo-1.0.0`):
 
 ```none
@@ -1085,7 +1085,7 @@ exists, this variable may be empty.
 
 ## Script-only variables
 
-A series a script-only variables are also available at certain stages of
+A series of script-only variables are also available at certain stages of
 releng-tool.
 
 (env-releng-generated-licenses)=
@@ -1274,7 +1274,7 @@ See also
 
 This option is used with
 [`RELENG_GLOBAL_OUTPUT_CONTAINER_DIR`](env-releng-global-out-container-dir) to
-hint that generate images should not default to a global output container
+hint that generated images should not default to a global output container
 path. While developers may want to rely on
 `RELENG_GLOBAL_OUTPUT_CONTAINER_DIR` for interim build files for partitioning
 or spacing reasons, developers may want final images/artifacts to be
@@ -1287,7 +1287,7 @@ export RELENG_GLOBAL_OUTPUT_CONTAINER_DIR=/mnt/extern-disk
 export RELENG_GLOBAL_OUTPUT_CONTAINER_NO_IMAGES=1
 ```
 
-If a build utilizes a global container output, files generates into
+If a build utilizes a global container output, files generated into
 [`IMAGES_DIR`](env-images-dir) will still output to the default images path:
 
 ```none
@@ -1341,7 +1341,7 @@ See also [Linting](linting) and [`lint_max_version`](conf-lint-max-version).
 :::
 
 Configures the images directory to use. By default, the images directory used is
-configured to `<root>/output/images`. If a user does not override a images
+configured to `<root>/output/images`. If a user does not override an images
 directory using the [`--images-dir` argument](arg-images-dir), the
 `RELENG_IMAGES_DIR` option can be used to override this location.
 
@@ -1391,7 +1391,7 @@ See also the [`--quirk` argument](arg-quirk).
 (env-tool-overrides)=
 ### Tool overrides
 
-Environment variables can be used to help override external tool invoked by the
+Environment variables can be used to help override external tools invoked by the
 releng-tool process. For example, when invoking CMake-based projects, the tool
 `cmake` will be invoked. However, if a builder is running on CentOS and CMake
 v3.x is desired, the tool `cmake3` needs to be invoked instead. To configure
