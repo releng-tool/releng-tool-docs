@@ -1,29 +1,63 @@
 # Installation
 
-The recommended method of installing/upgrading releng-tool is using
-[pipx][pipx]:
+releng-tool can be installed using various package installers or tooling which
+supports installing Python packages.
 
-```shell
-pipx install releng-tool
- (or)
-python -m pipx install releng-tool
+````{tab} pipx
+```{eval-rst}
+.. only:: latex
+
+    **pipx**
 ```
 
-If pipx is not available, users may use [pip][pip] instead:
+Install or upgrade releng-tool using [pipx][pipx] with one of the following:
+
+```shell
+pipx upgrade --install releng-tool
+```
+```shell
+python -m pipx upgrade --install releng-tool
+```
+```shell
+py -m pipx upgrade --install releng-tool
+```
+````
+
+````{tab} pip
+```{eval-rst}
+.. only:: latex
+
+    **pip**
+```
+
+Install or upgrade releng-tool using [pip][pip] with one of the following:
 
 ```shell
 pip install -U releng-tool
- (or)
+```
+
+```shell
 python -m pip install -U releng-tool
 ```
 
-To verify the package has been installed, the following command can be used:
+```shell
+py -m pip install -U releng-tool
+```
+````
+
+````{tab} uv
+```{eval-rst}
+.. only:: latex
+
+    **uv**
+```
+
+Install or upgrade releng-tool using [uv][uv]:
 
 ```shell
-releng-tool --version
- (or)
-python -m releng-tool --version
+uv tool install releng-tool
 ```
+````
 
 ## Quick-start
 
@@ -256,6 +290,14 @@ Open a Windows command prompt and invoke the following:
 > python -m releng-tool --version
 releng-tool ~version~
 ```
+
+Or if using the Python install manager:
+
+```doscon
+> py -m pip install -U releng-tool
+> py -m releng-tool --version
+releng-tool ~version~
+```
 ````
 
 (python-dependencies)=
@@ -318,15 +360,17 @@ To install the most recent development sources, the following
 
 ```shell
 pipx install git+https://github.com/releng-tool/releng-tool.git
- (or)
+```
+```shell
 pip install git+https://github.com/releng-tool/releng-tool.git
 ```
 
-Or, if looking to install with optional dependencies:
+Or, if looking to install with all optional dependencies:
 
 ```shell
 pipx install "releng-tool[all]@git+https://github.com/releng-tool/releng-tool.git"
- (or)
+```
+```shell
 pip install "releng-tool[all]@git+https://github.com/releng-tool/releng-tool.git"
 ```
 
@@ -335,3 +379,4 @@ pip install "releng-tool[all]@git+https://github.com/releng-tool/releng-tool.git
 [pipx]: https://pipx.pypa.io/
 [python]: https://www.python.org/
 [releng-tool-aur]: https://aur.archlinux.org/packages/releng-tool/
+[uv]: https://docs.astral.sh/uv/
