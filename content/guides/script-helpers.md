@@ -63,6 +63,7 @@ are listed below:
     See also the ``--verbose`` :ref:`argument <arg-verbose>`.
 
 .. autofunction:: warn
+.. autoexception:: RelengToolCriticalException
 ```
 
 ## Available variables
