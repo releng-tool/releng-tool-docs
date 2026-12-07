@@ -387,6 +387,12 @@ Variables available to scripts invoked by releng-tool:
 [`releng_version`](vars-releng_version)
 ```
 
+Exceptions available to scripts invoked by releng-tool:
+
+```{parsed-literal}
+[`RelengToolCriticalException`](releng_tool.RelengToolCriticalException)
+```
+
 ## Quirks
 
 Quirk options used by releng-tool:
