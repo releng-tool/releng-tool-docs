@@ -38,8 +38,8 @@ Inside the `libsdl` package, create a package definition
 `my-project/package/libsdl/libsdl.rt` with the following contents:
 
 ```python
-LIBSDL_LICENSE = ['Zlib']
-LIBSDL_LICENSE_FILES = ['LICENSE.txt']
+LIBSDL_LICENSE = 'Zlib'
+LIBSDL_LICENSE_FILES = 'LICENSE.txt'
 LIBSDL_SITE = 'https://www.libsdl.org/release/SDL2-${LIBSDL_VERSION}.tar.gz'
 LIBSDL_TYPE = 'cmake'
 LIBSDL_VERSION = '2.28.0'
@@ -194,6 +194,8 @@ With the following contents:
 [(*CMakeLists.txt*)](assets/sdl/CMakeLists.txt)
 
 ```cmake
+# SPDX-License-Identifier: 0BSD
+
 cmake_minimum_required(VERSION 3.11)
 
 set(BASE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
@@ -237,9 +239,11 @@ target_link_libraries(sample Threads::Threads)
 install (TARGETS sample RUNTIME DESTINATION bin)
 ```
 
-[(*main.c*)](assets/sdl/CMakeLists.txt)
+[(*main.c*)](assets/sdl/main.c)
 
 ```c
+// SPDX-License-Identifier: 0BSD
+
 #include <SDL2/SDL.h>
 #include <stdbool.h>
 #include <stdio.h>
