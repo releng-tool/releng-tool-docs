@@ -29,19 +29,20 @@ toolchain package:
 
 - Architecture: aarch64
 - libc: glibc
-- [https://toolchains.bootlin.com/.../aarch64--glibc--stable-2022.08-1.tar.bz2][toolchain-archive]
-- [https://toolchains.bootlin.com/.../aarch64--glibc--stable-2022.08-1.sha256][toolchain-hash]
-- (sha256: `844df3c99508030ee9cb1152cb182500bb9816ff01968f2e18591d51d766c9e7`)
+- [https://toolchains.bootlin.com/.../aarch64--glibc--stable-2026.08-1.tar.xz][toolchain-archive]
+- [https://toolchains.bootlin.com/.../aarch64--glibc--stable-2026.08-1.sha256][toolchain-hash]
+- (sha256: `0213efac9b5577f20d58de9431960a191347ffc2257b27ffe7250522bf1f7867`)
 
 Extract and place the toolchain into a desired location. In this example,
 we will place the toolchain under `/opt`. However, users can install the
 toolchain to whatever path they desire:
 
 ```shell-session
-$ tar -vxf <toolchain-archive>
-$ mv aarch64--glibc--stable-2022.08-1 /opt
-$ cd /opt/aarch64--glibc--stable-2022.08-1
-$ relocate-sdk.sh
+$ sha256sum aarch64--glibc--stable-2026.08-1.tar.xz
+$ tar -vxf aarch64--glibc--stable-2026.08-1.tar.xz
+$ mv aarch64--glibc--stable-2026.08-1 /opt
+$ cd /opt/aarch64--glibc--stable-2026.08-1
+$ ./relocate-sdk.sh
 ```
 
 Verify the ability to invoke GCC from the toolchain installation:
@@ -149,8 +150,8 @@ the following contents:
 
 ```python
 LIBNL_INSTALL_TYPE = 'staging'
-LIBNL_LICENSE = ['LGPL-2.1-or-later']
-LIBNL_LICENSE_FILES = ['COPYING']
+LIBNL_LICENSE = 'LGPL-2.1-or-later'
+LIBNL_LICENSE_FILES = 'COPYING'
 LIBNL_SITE = 'https://github.com/thom311/libnl/releases/download/libnl3_7_0/libnl-3.7.0.tar.gz'
 LIBNL_TYPE = 'autotools'
 LIBNL_VERSION = '3.7.0'
@@ -231,11 +232,11 @@ with the following contents:
 
 ```python
 NCURSES_INSTALL_TYPE = 'staging'
-NCURSES_LICENSE = ['X11']
-NCURSES_LICENSE_FILES = ['COPYING']
-NCURSES_SITE = 'https://invisible-mirror.net/archives/ncurses/ncurses-${NCURSES_VERSION}.tar.gz'
+NCURSES_LICENSE = 'X11'
+NCURSES_LICENSE_FILES = 'COPYING'
+NCURSES_SITE = 'https://ftp.gnu.org/gnu/ncurses/ncurses-${NCURSES_VERSION}.tar.gz'
 NCURSES_TYPE = 'autotools'
-NCURSES_VERSION = '6.4'
+NCURSES_VERSION = '6.6'
 
 NCURSES_CONF_ENV = MY_TOOLCHAIN_CONF_ENV
 NCURSES_CONF_DEFS = MY_TOOLCHAIN_CONF_DEFS
@@ -271,11 +272,11 @@ sources, we also want to update `ncurses.hash` with the contents:
 
 ```text
 # locally computed after verification with:
-#  https://invisible-island.net/archives/ncurses/ncurses-6.4.tar.gz.asc
+#  https://ftp.gnu.org/gnu/ncurses/ncurses-6.6.tar.gz.sig
 #  19882D92DDA4C400C22C0D56CC2AF4472167BE03
-sha256 6931283d9ac87c5073f30b6290c4c75f21632bb4fc3603ac8100812bed248159 ncurses-6.4.tar.gz
+sha256 355b4cbbed880b0381a04c46617b7656e362585d52e9cf84a67e2009b749ff11 ncurses-6.6.tar.gz
 # locally computed
-sha256 63de87399e9fc8860236082b6b0520e068e9eb1fad0ebd30202aa30bb6f690ac COPYING
+sha256 708999f95527e1ffa670c6fce288c6c600cb477dd04afcc1171422b3dd4ee226 COPYING
 ```
 
 In the previous `libnl` package, maintainers provided an official SHA-256
@@ -297,11 +298,11 @@ HTOP_NEEDS = [
     'ncurses',
 ]
 
-HTOP_LICENSE = ['GPL-2.0-or-later']
-HTOP_LICENSE_FILES = ['COPYING']
+HTOP_LICENSE = 'GPL-2.0-or-later'
+HTOP_LICENSE_FILES = 'COPYING'
 HTOP_SITE = 'https://github.com/htop-dev/htop/releases/download/${HTOP_VERSION}/htop-${HTOP_VERSION}.tar.xz'
 HTOP_TYPE = 'autotools'
-HTOP_VERSION = '3.2.2'
+HTOP_VERSION = '3.5.3'
 
 HTOP_CONF_ENV = MY_TOOLCHAIN_CONF_ENV
 HTOP_CONF_DEFS = MY_TOOLCHAIN_CONF_DEFS
@@ -327,8 +328,8 @@ Since `htop` package specifies a remote URL to download library sources,
 we also want to update `htop.hash` with the contents:
 
 ```text
-# https://github.com/htop-dev/htop/releases/download/3.2.2/htop-3.2.2.tar.xz.sha256
-sha256 bac9e9ab7198256b8802d2e3b327a54804dc2a19b77a5f103645b11c12473dc8 htop-3.2.2.tar.xz
+# https://github.com/htop-dev/htop/releases/download/3.5.3/htop-3.5.3.tar.xz.sha256
+sha256 a8b164386494cb85bb255a415a3f5f80afe7a0c4491da5d113b3a0f951087e65 htop-3.5.3.tar.xz
 # locally computed
 sha256 8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643 COPYING
 ```
@@ -362,5 +363,5 @@ This concludes this tutorial.
 [libnl]: https://www.infradead.org/~tgr/libnl/
 [ncurses]: https://invisible-island.net/ncurses/
 [spdx]: https://spdx.org/licenses/
-[toolchain-archive]: https://toolchains.bootlin.com/downloads/releases/toolchains/aarch64/tarballs/aarch64--glibc--stable-2022.08-1.tar.bz2
-[toolchain-hash]: https://toolchains.bootlin.com/downloads/releases/toolchains/aarch64/tarballs/aarch64--glibc--stable-2022.08-1.sha256
+[toolchain-archive]: https://toolchains.bootlin.com/downloads/releases/toolchains/aarch64/tarballs/aarch64--glibc--stable-2026.08-1.tar.xz
+[toolchain-hash]: https://toolchains.bootlin.com/downloads/releases/toolchains/aarch64/tarballs/aarch64--glibc--stable-2026.08-1.sha256
