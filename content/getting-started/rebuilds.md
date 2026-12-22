@@ -16,7 +16,7 @@
 
 ## Details
 
-As packages are processed in order (based off of detected dependencies, if any),
+As packages are processed in order (based on detected dependencies, if any),
 each package will go through their respective stages:
 
 1. Fetching
