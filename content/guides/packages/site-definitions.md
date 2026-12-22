@@ -31,7 +31,7 @@ LIBFOO_SITE = 'brz+lp:<project>'
 
 The value after the prefix is a path which will be provided to a `brz export`
 call [^brzexport]. Content from a Bazaar or Git repository will be fetched and
-archived into a file during fetch stage. Once a cached archive is made, the
+archived into a file during the fetch stage. Once a cached archive is made, the
 fetch stage will be skipped unless the archive is manually removed.
 
 ````{tab} Tagged Clone
@@ -71,7 +71,7 @@ LIBFOO_SITE = 'cvs+:ext:cvs@cvs.example.org:/usr/local/cvsroot mymodule'
 The value after the prefix is a space-separated pair, where the first part
 represents the CVSROOT [^cvsroot] to use and the second part specifies the
 CVS module [^cvsmodule]  to use. Content from a CVS repository will be
-fetched and archived into a file during fetch stage. Once a cached archive
+fetched and archived into a file during the fetch stage. Once a cached archive
 is made, the fetch stage will be skipped unless the archive is manually
 removed.
 
@@ -206,7 +206,7 @@ LIBFOO_SITE = 'lore+urc://sources.example.org'
 
 The site value (less prefix, if used) is used as the URL in a Lore clone
 [^loreclone] request. Content from a Lore repository will be fetched and
-archived into a file during fetch stage. Once a cached archive is made, the
+archived into a file during the fetch stage. Once a cached archive is made, the
 fetch stage will be skipped unless the archive is manually removed.
 
 ````{tab} Branch Clone
@@ -292,7 +292,7 @@ part specifies the Perforce depot path. Perforce data is fetched using
 `git p4 <option>` [^git-p4] command. This requires a host to have both
 [Git][git] and Perforce's [Helix Command-Line Client (P4)][perforce-cli]
 installed. Content from a Perforce depot will be fetched and archived into
-a file during fetch stage. Once a cached archive is made, the fetch stage
+a file during the fetch stage. Once a cached archive is made, the fetch stage
 will be skipped unless the archive is manually removed.
 
 ````{tab} Revision Clone
@@ -352,8 +352,9 @@ LIBFOO_SITE = 'svn+https://svn.example.com/repos/libfoo/c/branches/libfoo-1.2'
 
 The value after the prefix is a path which will be provided to a
 `svn checkout` call [^svncheckout]. Content from a Subversion repository will
-be fetched and archived into a file during fetch stage. Once a cached archive
-is made, the fetch stage will be skipped unless the archive is manually removed.
+be fetched and archived into a file during the fetch stage. Once a cached
+archive is made, the fetch stage will be skipped unless the archive is
+manually removed.
 
 ````{tab} Explicit Tagged Clone
 
