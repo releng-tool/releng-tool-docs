@@ -283,7 +283,7 @@ Configuration options parsed by releng-tool for a package definition:
 [`LIBFOO_GIT_DEPTH`](pkg-opt-git-depth) = int # &gt;= 0
 [`LIBFOO_GIT_OBJECT_FORMAT`](pkg-opt-git-object-format) = '&lt;format&gt;'
 &nbsp;&nbsp;└── sha1, sha256
-[`LIBFOO_GIT_REFSPECS`](pkg-opt-git-refspecs) = ['&lt;refspec&gt;'] # e.g. pull
+[`LIBFOO_GIT_REFSPECS`](pkg-opt-git-refspecs) = ['&lt;refspec&gt;'] # e.g. ['pull/*']
 [`LIBFOO_GIT_SUBMODULES`](pkg-opt-git-submodules) = bool
 [`LIBFOO_GIT_VERIFY_REVISION`](pkg-opt-git-verify-revision) = bool
 [`LIBFOO_HOST_PROVIDES`](pkg-opt-host-provides) = '&lt;tool&gt;' or ['&lt;tool-a&gt;', '&lt;tool-b&gt;']
@@ -346,7 +346,7 @@ Functions available to scripts invoked by releng-tool or importable via
 [`debug`](releng_tool.debug)(msg, *args)
 [`err`](releng_tool.err)(msg, *args)
 [`hint`](releng_tool.hint)(msg, *args)
-[`log`](releng_tool.log)(msg, *args)
+[`log`](releng_tool.log)(msg, *args, end='\n', expand=True)
 [`note`](releng_tool.note)(msg, *args)
 [`releng_cat`](releng_tool.releng_cat)(file, *args)
 [`releng_copy`](releng_tool.releng_copy)(src, dst, quiet=False, critical=True, dst_dir=None, nested=False)
@@ -365,16 +365,16 @@ Functions available to scripts invoked by releng-tool or importable via
 [`releng_is_debug_mode`](releng_tool.releng_is_debug_mode)()
 [`releng_is_verbose_mode`](releng_tool.releng_is_verbose_mode)()
 [`releng_join`](releng_tool.releng_join)(path, *args)
-[`releng_ls`](releng_tool.releng_ls)(dir_, recursive=False)
+[`releng_ls`](releng_tool.releng_ls)(dir_=None, recursive=False)
 [`releng_mkdir`](releng_tool.releng_mkdir)(dir_, *args, quiet=False, critical=True)
 [`releng_move`](releng_tool.releng_move)(src, dst, quiet=False, critical=True, dst_dir=None, nested=False)
 [`releng_move_into`](releng_tool.releng_move_into)(src, dst, quiet=False, critical=True, nested=False)
 [`releng_path`](releng_tool.releng_path)(*pathsegments)
-[`releng_register_env_path`](releng_tool.releng_register_env_path)(path, critical=True, force=False, key='PATH', prepend=False)
-[`releng_register_python_path`](releng_tool.releng_register_python_path)(path, critical=True, force=False, prepend=False)
+[`releng_register_env_path`](releng_tool.releng_register_env_path)(dir_, critical=True, force=False, key='PATH', prepend=False)
+[`releng_register_python_path`](releng_tool.releng_register_python_path)(dir_, critical=True, force=False, prepend=False)
 [`releng_remove`](releng_tool.releng_remove)(path, quiet=False)
 [`releng_require_version`](releng_tool.releng_require_version)(minver, maxver=None, quiet=False, critical=True)
-[`releng_step`](releng_tool.releng_step)(key, force=False, dir_=None)
+[`releng_step`](releng_tool.releng_step)(key, dir_=None, force=False)
 [`releng_symlink`](releng_tool.releng_symlink)(target, link_path, quiet=False, critical=True, lpd=False, relative=True)
 [`releng_tmpdir`](releng_tool.releng_tmpdir)(dir_=None, *args, wd=False)
 [`releng_touch`](releng_tool.releng_touch)(file, *args)
