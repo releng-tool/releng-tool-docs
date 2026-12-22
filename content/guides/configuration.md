@@ -384,6 +384,9 @@ See also [`LIBFOO_PREFIX`](pkg-opt-prefix) and [`PREFIX`](env-prefix).
 (conf-url-mirror)=
 ### `url_mirror`
 
+:::{versionchanged} 4.4 Support added for the `revision` format option.
+:::
+
 Specifies a mirror base site to be used for URL fetch requests. If this
 option is set, any URL fetch requests will first be tried on the configured
 mirror before attempting to acquire from the defined site in a package
@@ -399,6 +402,7 @@ releng_config(
 The `url_mirror` configuration also accepts the following format options:
 
 - `name`: the name of a package
+- `revision`: the revision of a package
 - `version`: the version of a package
 
 For example:
