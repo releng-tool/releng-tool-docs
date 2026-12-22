@@ -40,24 +40,10 @@ are invoked with:
   (see also [`CACHE_DIR`](env-cache-dir)).
 
 ````{tab} Configuration
-```{eval-rst}
-.. only:: latex
-
-    Configuration stage
-    -------------------
-```
-
 Cargo packages do not have a configuration stage.
 ````
 
 ````{tab} Build
-```{eval-rst}
-.. only:: latex
-
-    Build stage
-    -----------
-```
-
 The build stage invokes `cargo build` with the arguments:
 
 ```none
@@ -94,13 +80,6 @@ The environment variable `CARGO_BUILD_JOBS` is populated by either the
 ````
 
 ````{tab} Install
-```{eval-rst}
-.. only:: latex
-
-    Install stage
-    -------------
-```
-
 The install stage invokes `cargo install` with the arguments:
 
 ```none

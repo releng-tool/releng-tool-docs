@@ -47,13 +47,6 @@ Python package to set. See also the
 [Python package examples](/examples/examples-python)
 
 ````{tab} Flit
-```{eval-rst}
-.. only:: latex
-
-    Flit build stage
-    ----------------
-```
-
 The build stage invokes Python with the `flit_core.wheel` module and arguments:
 
 ```none
@@ -62,13 +55,6 @@ python -m flit_core.wheel
 ````
 
 ````{tab} Hatch
-```{eval-rst}
-.. only:: latex
-
-    Hatch build stage
-    -----------------
-```
-
 The build stage invokes Python with the `hatch` module and arguments:
 
 ```none
@@ -77,13 +63,6 @@ python -m hatch --no-interactive build --target wheel
 ````
 
 ````{tab} PDM
-```{eval-rst}
-.. only:: latex
-
-    PDM build stage
-    ---------------
-```
-
 The build stage invokes Python with the `pdm` module and arguments:
 
 ```none
@@ -92,13 +71,6 @@ python -m pdm --ignore-python build --no-isolation --no-sdist
 ````
 
 ````{tab} PEP 517 build (Default)
-```{eval-rst}
-.. only:: latex
-
-    PEP 517 build stage (Default)
-    -----------------------------
-```
-
 The build stage invokes Python with the `build` module and arguments:
 
 ```none
@@ -107,13 +79,6 @@ python -m build --no-isolation --wheel
 ````
 
 ````{tab} Poetry
-```{eval-rst}
-.. only:: latex
-
-    Poetry build stage
-    ------------------
-```
-
 The build stage invokes Python with the `poetry` module and arguments:
 
 ```none
@@ -122,13 +87,6 @@ python -m poetry build --no-interaction
 ````
 
 ````{tab} Setuptools
-```{eval-rst}
-.. only:: latex
-
-    Setuptools build stage
-    ----------------------
-```
-
 The build stage invokes Python with the `setup.py` file and arguments:
 
 ```none
@@ -144,13 +102,6 @@ python -c "import setuptools; setuptools.setup()" --no-user-cfg bdist_wheel
 ````
 
 ````{tab} distutils
-```{eval-rst}
-.. only:: latex
-
-    distutils build stage
-    ---------------------
-```
-
 The build stage invokes Python with the `setup.py` file and arguments:
 
 ```none

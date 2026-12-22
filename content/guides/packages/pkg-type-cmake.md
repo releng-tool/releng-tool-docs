@@ -64,13 +64,6 @@ See also the [CMake package examples](/examples/examples-cmake). All stages
 are invoked with a [`PKG_BUILD_DIR`](env-pkg-build-dir) working directory.
 
 ````{tab} Configuration
-```{eval-rst}
-.. only:: latex
-
-    Configuration stage
-    -------------------
-```
-
 The configuration stage invokes `cmake` with the arguments:
 
 ```none
@@ -125,13 +118,6 @@ quirk.
 ````
 
 ````{tab} Build
-```{eval-rst}
-.. only:: latex
-
-    Build stage
-    -----------
-```
-
 The build stage invokes `cmake` with the arguments:
 
 ```none
@@ -158,13 +144,6 @@ in a single job, the environment variable will not be set.
 ````
 
 ````{tab} Install
-```{eval-rst}
-.. only:: latex
-
-    Install stage
-    -------------
-```
-
 The install stage invokes `cmake` with the arguments:
 
 ```none

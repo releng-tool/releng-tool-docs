@@ -19,13 +19,6 @@ See also the [SCons package examples](/examples/examples-scons). All stages
 are invoked with a [`PKG_BUILD_DIR`](env-pkg-build-dir) working directory.
 
 ````{tab} Configuration
-```{eval-rst}
-.. only:: latex
-
-    Configuration stage
-    -------------------
-```
-
 Default configurations for SCons packages will not run a configuration stage.
 However, if a user wants to run a specific target during this stage, a
 target can be added into the configuration options. For example, if the
@@ -49,13 +42,6 @@ Alternatively, if no configuration options are specified, a
 ````
 
 ````{tab} Build
-```{eval-rst}
-.. only:: latex
-
-    Build stage
-    -----------
-```
-
 The build stage invokes `scons` with the arguments:
 
 ```none
@@ -81,13 +67,6 @@ in a single job, the argument will not be used.
 ````
 
 ````{tab} Install
-```{eval-rst}
-.. only:: latex
-
-    Install stage
-    -------------
-```
-
 The install stage invokes `scons` with an `install` target:
 
 ```none

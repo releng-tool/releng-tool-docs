@@ -2,8 +2,11 @@
 # SPDX-License-Identifier: BSD-2-Clause
 
 from babel import Locale
+from docutils import nodes
 from sphinx.errors import ConfigError
 from sphinx.ext.autodoc import cut_lines
+from sphinx.transforms.post_transforms import SphinxPostTransform
+from sphinx_inline_tabs._impl import TabContainer
 import docutils
 import os
 import sys
@@ -158,8 +161,28 @@ latex_engine = 'xelatex'
 latex_logo = '_static/logo.png'
 
 
+# transform for converting inline tab labels into small rubric-like nodes
+class LatexTabTransform(SphinxPostTransform):
+    default_priority = 500
+    formats = ('latex',)
+
+    def run(self, **kwargs):
+        for node in list(self.document.findall(TabContainer)):
+            label_node, content_node = node.children[0], node.children[1]
+            new_node = nodes.paragraph(
+                '', '',
+                nodes.raw('', r'{\small\textbf{', format='latex'),
+                *label_node.children,
+                nodes.raw('', r'}}', format='latex'),
+            )
+            node.replace_self([new_node, *content_node.children])
+
+
 # documentation setup
 def setup(app):
+    # transform for converting inlined tab labels into small rubric-like nodes
+    app.add_post_transform(LatexTabTransform)
+
     # remove first line description docstrings in documentation
     app.connect('autodoc-process-docstring', cut_lines(1))
 

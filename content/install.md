@@ -4,12 +4,6 @@ releng-tool can be installed using various package installers or tooling which
 supports installing Python packages.
 
 ````{tab} pipx
-```{eval-rst}
-.. only:: latex
-
-    **pipx**
-```
-
 Install or upgrade releng-tool using [pipx][pipx] with one of the following:
 
 ```shell
@@ -24,12 +18,6 @@ py -m pipx upgrade --install releng-tool
 ````
 
 ````{tab} pip
-```{eval-rst}
-.. only:: latex
-
-    **pip**
-```
-
 Install or upgrade releng-tool using [pip][pip] with one of the following:
 
 ```shell
@@ -46,12 +34,6 @@ py -m pip install -U releng-tool
 ````
 
 ````{tab} uv
-```{eval-rst}
-.. only:: latex
-
-    **uv**
-```
-
 Install or upgrade releng-tool using [uv][uv]:
 
 ```shell
@@ -65,25 +47,12 @@ The following provides a series of steps to assist in preparing a new
 environment to use this package.
 
 `````{tab} Linux
-```{eval-rst}
-.. only:: latex
-
-    Linux
-    -----
-```
-
 While the use of [Python][python]/[pipx][pipx] is almost consistent between
 Linux distributions, below is a series of helpful steps to install
 this package under specific distributions of Linux. From a terminal,
 invoke the following commands:
 
 ````{tab} Alpine
-```{eval-rst}
-.. only:: latex
-
-    **Alpine**
-```
-
 ```shell-session
 # apk add pipx
 # pipx install --global releng-tool
@@ -101,12 +70,6 @@ releng-tool <version>
 ````
 
 ````{tab} Arch
-```{eval-rst}
-.. only:: latex
-
-    **Arch**
-```
-
 ```shell-session
 # pacman -S python-pipx
 # pipx install --global releng-tool
@@ -126,11 +89,6 @@ This package is also [available on AUR][releng-tool-aur].
 ````
 
 ````{tab} Debian
-```{eval-rst}
-.. only:: latex
-
-    **Debian**
-```
 ```shell-session
 # apt-get install -y pipx
 # pipx install --global releng-tool
@@ -148,11 +106,6 @@ releng-tool <version>
 ````
 
 ````{tab} Fedora
-```{eval-rst}
-.. only:: latex
-
-    **Fedora**
-```
 ```shell-session
 # dnf install -y pipx
 # pipx install --global releng-tool
@@ -170,11 +123,6 @@ releng-tool <version>
 ````
 
 ````{tab} openSUSE
-```{eval-rst}
-.. only:: latex
-
-    **openSUSE**
-```
 ```shell-session
 # zypper install -y python3-pipx
 # pipx install --global releng-tool
@@ -192,11 +140,6 @@ releng-tool <version>
 ````
 
 ````{tab} Ubuntu 24
-```{eval-rst}
-.. only:: latex
-
-    **Ubuntu 24**
-```
 ```shell-session
 # apt-get install -y pipx
 # pipx ensurepath
@@ -216,11 +159,6 @@ releng-tool <version>
 ````
 
 ````{tab} Ubuntu 26
-```{eval-rst}
-.. only:: latex
-
-    **Ubuntu 26**
-```
 ```shell-session
 # apt-get install -y pipx
 # pipx install --global releng-tool
@@ -239,12 +177,6 @@ releng-tool <version>
 `````
 
 ````{tab} OS X
-```{eval-rst}
-.. only:: latex
-
-    OS X
-    ----
-```
 From a terminal, invoke the following commands if using `pipx`:
 
 ```shell-session
@@ -266,13 +198,6 @@ releng-tool <version>
 ````
 
 ````{tab} Windows
-```{eval-rst}
-.. only:: latex
-
-    Windows
-    -------
-```
-
 If not already installed, download the most recent version of [Python][python]:
 
 > Python — Downloads \

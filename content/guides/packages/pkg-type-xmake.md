@@ -30,13 +30,6 @@ See also the [Xmake package examples](/examples/examples-xmake). All stages
 are invoked with a [`PKG_BUILD_DIR`](env-pkg-build-dir) working directory.
 
 ````{tab} Configuration
-```{eval-rst}
-.. only:: latex
-
-    Configuration stage
-    -------------------
-```
-
 The configuration stage invokes `xmake` with the arguments:
 
 ```none
@@ -69,13 +62,6 @@ are provided when using `staging_and_target`.
 ````
 
 ````{tab} Build
-```{eval-rst}
-.. only:: latex
-
-    Build stage
-    -----------
-```
-
 The build stage invokes `xmake` with the arguments:
 
 ```none
@@ -96,13 +82,6 @@ in a single job, the argument will not be used.
 ````
 
 ````{tab} Install
-```{eval-rst}
-.. only:: latex
-
-    Install stage
-    -------------
-```
-
 The install stage invokes `xmake` with the arguments:
 
 ```none

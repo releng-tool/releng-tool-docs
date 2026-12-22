@@ -30,13 +30,6 @@ See also the [Meson package examples](/examples/examples-meson). All stages
 are invoked with a [`PKG_BUILD_DIR`](env-pkg-build-dir) working directory.
 
 ````{tab} Configuration
-```{eval-rst}
-.. only:: latex
-
-    Configuration stage
-    -------------------
-```
-
 The configuration stage invokes `meson` with the arguments:
 
 ```none
@@ -72,13 +65,6 @@ will also be included.
 ````
 
 ````{tab} Build
-```{eval-rst}
-.. only:: latex
-
-    Build stage
-    -----------
-```
-
 The build stage invokes `meson` with the arguments:
 
 ```none
@@ -95,13 +81,6 @@ in a single job, the argument will not be used.
 ````
 
 ````{tab} Install
-```{eval-rst}
-.. only:: latex
-
-    Install stage
-    -------------
-```
-
 The install stage invokes `meson` with the arguments:
 
 ```none

@@ -47,11 +47,6 @@ will use its existing revision in the package definition.
 This can be demonstrated in a shell as follows:
 
 ````{tab} Linux/OS X
-```{eval-rst}
-.. only:: latex
-
-    **Linux/OS X**
-```
 ```shell-session
 $ export LIBA_FORCE_REVISION=v2.3.4
 $ export MY_APP_FORCE_REVISION=feature/new-stuff
@@ -61,11 +56,6 @@ $ releng-tool
 ````
 
 ````{tab} Windows
-```{eval-rst}
-.. only:: latex
-
-    **Windows**
-```
 ```doscon
 > set LIBA_FORCE_REVISION=v2.3.4
 > set MY_APP_FORCE_REVISION=feature/new-stuff
@@ -80,11 +70,6 @@ ensure environment variables are configured. Consider the following CI
 definition examples:
 
 ````{tab} GitHub
-```{eval-rst}
-.. only:: latex
-
-    **GitHub**
-```
 ```yaml
 on:
   workflow_dispatch:
@@ -110,11 +95,6 @@ jobs:
 ````
 
 ````{tab} GitLab (Inputs)
-```{eval-rst}
-.. only:: latex
-
-    **GitLab (Inputs)**
-```
 ```yaml
 spec:
   inputs:
@@ -140,11 +120,6 @@ test:
 ````
 
 ````{tab} GitLab (Variables)
-```{eval-rst}
-.. only:: latex
-
-    **GitLab (Variables)**
-```
 ```yaml
 variables:
   LIBA_FORCE_REVISION:
@@ -160,11 +135,6 @@ test:
 ````
 
 ````{tab} Jenkins
-```{eval-rst}
-.. only:: latex
-
-    **Jenkins**
-```
 ```groovy
 pipeline {
     agent any
