@@ -251,7 +251,7 @@ Invokes a query request for configuration information on the project.
 releng-tool query
 ```
 
-See also [Querying](querying) and the [`libfoo-query`](action-pkg-query) action.
+See also [Querying](querying) and the [`<pkg>-query`](action-pkg-query) action.
 
 (action-sbom)=
 ### `sbom`
