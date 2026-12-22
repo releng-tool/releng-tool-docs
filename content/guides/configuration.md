@@ -128,7 +128,7 @@ assumed to be external packages.
 ```python
 releng_config(
     ...
-    default_internal=True,    
+    default_internal=True,
 )
 ```
 
