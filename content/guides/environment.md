@@ -1490,6 +1490,31 @@ directory using the [`--images-dir` argument](arg-images-dir), the
 
 See also [`IMAGES_DIR`](env-images-dir).
 
+(env-releng-print-versions-at-end)=
+### `RELENG_PRINT_VERSIONS_AT_END=1`
+
+:::{versionadded} 4.4
+:::
+
+Print package versions banner at the end of a run. This may be useful for
+users who prefer to inspect the tail of a build output.
+
+````{tab} Shell
+```shell
+export RELENG_PRINT_VERSIONS_AT_END=1
+```
+````
+````{tab} Command
+```batch
+set RELENG_PRINT_VERSIONS_AT_END=1
+```
+````
+````{tab} PowerShell
+```powershell
+$env:RELENG_PRINT_VERSIONS_AT_END=1
+```
+````
+
 (env-releng-out-dir)=
 ### `RELENG_OUTPUT_DIR=<dir>`
 
