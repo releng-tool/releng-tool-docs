@@ -1147,6 +1147,22 @@ Instructs releng-tool to avoid populating a build identifier from supported
 vendor CI contexts, in the case where a build identifier is not explicitly
 provided.
 
+````{tab} Shell
+```shell
+export RELENG_BUILD_ID_NO_IMPLICIT=1
+```
+````
+````{tab} Command
+```batch
+set RELENG_BUILD_ID_NO_IMPLICIT=1
+```
+````
+````{tab} PowerShell
+```powershell
+$env:RELENG_BUILD_ID_NO_IMPLICIT=1
+```
+````
+
 See also [`RELENG_BUILD_ID`](env-releng-build-id) and
 [passthrough options](tips/passthrough-options).
 
@@ -1181,9 +1197,21 @@ Hint to delay execution at the start of a run. releng-tool will print package
 versions at the start of an execution. Users who wish to delay the execution
 for a moment after printing this information can set this variable.
 
-```
+````{tab} Shell
+```shell
 export RELENG_DELAYED_START=1
 ```
+````
+````{tab} Command
+```batch
+set RELENG_DELAYED_START=1
+```
+````
+````{tab} PowerShell
+```powershell
+$env:RELENG_DELAYED_START=1
+```
+````
 
 This is to help users perform active inspections of used revisions, allowing
 easy active log reading before packages may trigger extensive log messages.
@@ -1377,6 +1405,22 @@ See also
 Suppress the [warning](tips/privileged-builds) generated when running
 releng-tool with an elevated user.
 
+````{tab} Shell
+```shell
+export RELENG_IGNORE_RUNNING_AS_ROOT=1
+```
+````
+````{tab} Command
+```batch
+set RELENG_IGNORE_RUNNING_AS_ROOT=1
+```
+````
+````{tab} PowerShell
+```powershell
+$env:RELENG_IGNORE_RUNNING_AS_ROOT=1
+```
+````
+
 (env-releng-ignore-unknown-args)=
 ### `RELENG_IGNORE_UNKNOWN_ARGS=1`
 
@@ -1385,6 +1429,22 @@ releng-tool with an elevated user.
 
 Suppress the warning/error generated when running releng-tool with unknown
 arguments.
+
+````{tab} Shell
+```shell
+export RELENG_IGNORE_UNKNOWN_ARGS=1
+```
+````
+````{tab} Command
+```batch
+set RELENG_IGNORE_UNKNOWN_ARGS=1
+```
+````
+````{tab} PowerShell
+```powershell
+$env:RELENG_IGNORE_UNKNOWN_ARGS=1
+```
+````
 
 See also the [`--relaxed-args` argument](arg-relaxed-args).
 
@@ -1397,9 +1457,21 @@ See also the [`--relaxed-args` argument](arg-relaxed-args).
 Configures the maximum lint version checks when using the [`lint`](action-lint)
 action.
 
-```
+````{tab} Shell
+```shell
 export RELENG_LINT_MAX_VERSION=3.0
 ```
+````
+````{tab} Command
+```batch
+set RELENG_LINT_MAX_VERSION=3.0
+```
+````
+````{tab} PowerShell
+```powershell
+$env:RELENG_LINT_MAX_VERSION=3.0
+```
+````
 
 The version provided maps to the version of a target releng-tool release.
 
@@ -1441,6 +1513,22 @@ See also
 :::
 
 Configures the number of jobs to use (defaults to `0`; automatic).
+
+````{tab} Shell
+```shell
+export RELENG_PARALLEL_LEVEL=4
+```
+````
+````{tab} Command
+```batch
+set RELENG_PARALLEL_LEVEL=4
+```
+````
+````{tab} PowerShell
+```powershell
+$env:RELENG_PARALLEL_LEVEL=4
+```
+````
 
 If the total number of jobs provided is negative, it will subtract the
 provided value from the automatic job detection count (to a minimum of one).
