@@ -151,6 +151,14 @@ latex_elements = {
         \definecolor{TitleColor}{rgb}{0,0,0}
         \definecolor{VerbatimColor}{rgb}{0.98,0.98,0.98}
 
+        % scale box drawing characters to avoid undesired spacing
+        \usepackage{newunicodechar}
+        \fvset{formatcom=\def\strut{\vphantom{\raisebox{-0.15ex}{\scalebox{1}[1.25]{│}}}}}
+        \newunicodechar{│}{\raisebox{-0.15ex}{\scalebox{1}[1.25]{│}}}
+        \newunicodechar{├}{\raisebox{-0.15ex}{\scalebox{1}[1.25]{├}}}
+        \newunicodechar{└}{\raisebox{-0.15ex}{\scalebox{1}[1.25]{└}}}
+        \newunicodechar{─}{\raisebox{-0.15ex}{\scalebox{1}[1.25]{─}}}
+
         % new page for each section
         \newcommand{\sectionbreak}{\newpage}
 
@@ -209,6 +217,7 @@ def on_conf(app=None, config=None):
 
 def on_html_page_context(app, pagename, templatename, context, doctree):
     app.add_css_file('theme_overrides.css')
+    app.add_js_file('theme_overrides.js')
 
     if app.builder.name == 'singlehtml':
         app.add_css_file('theme_overrides_singlebuilder.css')

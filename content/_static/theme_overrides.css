@@ -95,9 +95,10 @@ div.versionremoved p {
     margin-top: 0 !important;
 }
 
-/* use "Cascadia Code" for a font for better block element support */
-pre {
-    font-family: Cascadia Code, var(--font-stack--monospace) !important;
+/* style for box characters to allow scaling to avoid line-height issues */
+.box {
+    display: inline-block;
+    transform: scaleY(1.4) translateY(-0.04em);
 }
 
 /* reduce header font size for quirks which have a long name */
