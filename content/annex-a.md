@@ -218,7 +218,7 @@ Other environment variables accepted by releng-tool:
 [`RELENG_LINT_MAX_VERSION=<version>`](env-releng-lint-max-version)
 [`RELENG_PRINT_VERSIONS_AT_END=1`](env-releng-print-versions-at-end)
 [`RELENG_OUTPUT_DIR=<dir>`](env-releng-out-dir)
-[`RELENG_PARALLEL_LEVEL=<level>1](env-releng-parallel-level)
+[`RELENG_PARALLEL_LEVEL=<level>`](env-releng-parallel-level)
 [`RELENG_QUIRKS=<quirks>`](env-releng-quirks)
 ```
 
