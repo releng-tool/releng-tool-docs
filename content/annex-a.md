@@ -84,6 +84,7 @@ Options which are read by releng-tool from a project's configuration script
 releng_config(
 &nbsp;&nbsp;&nbsp;&nbsp;[`cache_ext`](conf-cache-ext)=&lt;callable&gt;,
 &nbsp;&nbsp;&nbsp;&nbsp;[`default_devmode_ignore_cache`](conf-default-devmode-ignore-cache)=bool,
+&nbsp;&nbsp;&nbsp;&nbsp;[`default_cargo_target`](conf-default-cargo-target)=str,
 &nbsp;&nbsp;&nbsp;&nbsp;[`default_cmake_build_type`](conf-default-cmake-build-type)=str,
 &nbsp;&nbsp;&nbsp;&nbsp;[`default_meson_build_type`](conf-default-meson-build-type)=str,
 &nbsp;&nbsp;&nbsp;&nbsp;[`default_internal`](conf-default-internal)=bool,
@@ -251,6 +252,7 @@ Configuration options parsed by releng-tool for a package definition:
 [`LIBFOO_BUILD_SUBDIR`](pkg-opt-build-subdir) = '&lt;subdir&gt;'
 [`LIBFOO_CARGO_NAME`](pkg-opt-cargo-name) = '&lt;name&gt;'
 [`LIBFOO_CARGO_NOINSTALL`](pkg-opt-cargo-noinstall) = bool
+[`LIBFOO_CARGO_TARGET`](pkg-opt-cargo-target) = '&lt;tuple&gt;'
 [`LIBFOO_CMAKE_BUILD_TYPE`](pkg-opt-cmake-build-type) = '&lt;build-type&gt;'
 &nbsp;&nbsp;└── Debug, Release, RelWithDebInfo (default), MinSizeRel
 [`LIBFOO_CMAKE_NOINSTALL`](pkg-opt-cmake-noinstall) = bool

@@ -4,6 +4,8 @@
 :::
 :::{versionchanged} 1.4 Added support for dependency patching.
 :::
+:::{versionchanged} 4.4 `CARGO_BUILD_TARGET` is no longer filtered.
+:::
 
 A Cargo package provides support for processing a [Cargo][cargo] supported
 module.
@@ -61,6 +63,9 @@ With the following environment variables set:
 CARGO_BUILD_JOBS=<NJOBS>
 ```
 
+If [`LIBFOO_CARGO_TARGET`](pkg-opt-cargo-target) is set, the `--target`
+argument with the respective configuration value will be provided.
+
 If [`LIBFOO_VCS_TYPE`](pkg-opt-vcs-type) is configured to `local`, the
 `--locked` argument is not provided by default.
 
@@ -105,6 +110,9 @@ install into (see also [`LIBFOO_INSTALL_TYPE`](pkg-opt-install-type)).
 `cargo install` may be invoked multiple times for each target it needs to
 install into. Although, if a package defines build options that define a root
 path (`--root`), an install is only invoked once with the provided path.
+
+If [`LIBFOO_CARGO_TARGET`](pkg-opt-cargo-target) is set, the `--target`
+argument with the respective configuration value will be provided.
 
 The installation stage can be skipped by configuring
 [`LIBFOO_CARGO_NOINSTALL`](pkg-opt-cargo-noinstall).
@@ -153,6 +161,20 @@ By default, the installation stage is invoked with a value of `False`.
 ```python
 LIBFOO_CARGO_NOINSTALL = True
 ```
+
+(pkg-opt-cargo-target)=
+## `LIBFOO_CARGO_TARGET`
+
+:::{versionadded} 4.4
+:::
+
+Provides a cross-compilation target to use for a Cargo package.
+
+```python
+LIBFOO_CARGO_TARGET = '<tuple>'
+```
+
+See also [`default_cargo_target`](conf-default-cargo-target).
 
 (pkg-opt-cargo-env)=
 :::{include} _pkg-env.md

@@ -461,6 +461,27 @@ releng_config(
 The above transform indicates that all packages using the
 `static.example.org` site will be `tgz` archives.
 
+(conf-default-cargo-target)=
+### `default_cargo_target`
+
+:::{versionadded} 4.4
+:::
+
+[Cargo](/guides/packages/pkg-type-cargo) packages can configure their
+cross-compilation target on individual packages using
+[`LIBFOO_CARGO_TARGET`](pkg-opt-cargo-target). However, if a developer
+wishes to configure the default target across all Cargo packages, this
+option may be used.
+
+```python
+releng_config(
+    ...
+    default_cargo_target='<tuple>',
+)
+```
+
+See also [`LIBFOO_CARGO_TARGET`](pkg-opt-cargo-target).
+
 (conf-default-cmake-build-type)=
 ### `default_cmake_build_type`
 
