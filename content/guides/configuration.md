@@ -540,7 +540,7 @@ See also [`LIBFOO_DEVMODE_IGNORE_CACHE`](pkg-opt-devmode-ignore-cache).
 build type on individual packages using
 [`LIBFOO_MESON_BUILD_TYPE`](pkg-opt-meson-build-type). However, if a developer
 wishes to configure the default build type across all Meson packages, this
-option may be used. For example, to default to using the `Release` build type,
+option may be used. For example, to default to using the `release` build type,
 the following may be used:
 
 ```python
