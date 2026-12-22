@@ -628,6 +628,12 @@ See also [licenses](licenses).
 :::{versionadded} 3.0
 :::
 
+:::{tip}
+Using the environment option
+[`RELENG_LINT_MAX_VERSION`](env-releng-lint-max-version) in CI or a calling
+script may result in a better developer experience.
+:::
+
 Configures the maximum lint version checks when using the [`lint`](action-lint)
 action.
 
