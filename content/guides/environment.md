@@ -1318,7 +1318,7 @@ arguments.
 See also the [`--relaxed-args` argument](arg-relaxed-args).
 
 (env-releng-lint-max-version)=
-### `RELENG_LINT_MAX_VERSION=<dir>`
+### `RELENG_LINT_MAX_VERSION=<version>`
 
 :::{versionadded} 3.0
 :::
@@ -1378,7 +1378,7 @@ See also the [`--jobs` argument](arg-jobs), [`NJOBS`](env-njobs) and
 [`NJOBSCONF`](env-njobsconf).
 
 (env-releng-quirks)=
-### `RELENG_QUIRKS=<level>`
+### `RELENG_QUIRKS=<quirks>`
 
 :::{versionadded} 4.1
 :::
