@@ -209,6 +209,7 @@ Other environment variables accepted by releng-tool:
 [`RELENG_CACHE_DIR=<dir>`](env-releng-cache-dir)
 [`RELENG_DELAYED_START=1`](env-releng-delayed-start)
 [`RELENG_DL_DIR=<dir>`](env-releng-dl-dir)
+[`RELENG_GLOBAL_ASSETS_CONTAINER_DIR=<dir>`](env-releng-global-assets-container-dir)
 [`RELENG_GLOBAL_OUTPUT_CONTAINER_DIR=<dir>`](env-releng-global-out-container-dir)
 [`RELENG_GLOBAL_OUTPUT_CONTAINER_NO_IMAGES=1`](env-releng-global-out-container-no-images)
 [`RELENG_IGNORE_RUNNING_AS_ROOT=1`](env-releng-ignore-running-as-root)

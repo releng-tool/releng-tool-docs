@@ -1126,6 +1126,9 @@ the [`--assets-dir` argument](arg-assets-dir), the `RELENG_ASSETS_DIR` can be
 used as the container directory override for both cache and download
 content.
 
+See also
+[`RELENG_GLOBAL_ASSETS_CONTAINER_DIR`](env-releng-global-assets-container-dir).
+
 (env-releng-build-id-set)=
 ### `RELENG_BUILD_ID=<id>`
 
@@ -1198,6 +1201,74 @@ directory using the [`--dl-dir` argument](arg-dl-dir), the `RELENG_DL_DIR`
 option can be used to override this location.
 
 See also [`DL_DIR`](env-dl-dir).
+
+(env-releng-global-assets-container-dir)=
+### `RELENG_GLOBAL_ASSETS_CONTAINER_DIR=<dir>`
+
+```{note}
+This environment variable is always ignored when either the
+[`--assets-dir <dir>`](arg-assets-dir) or
+[`RELENG_ASSETS_DIR`](env-releng-assets-dir) environment variable is used.
+```
+
+:::{versionadded} 4.4
+:::
+
+Configures a "global" container directory used to hold the cache and
+download contents of releng-tool projects. Projects will typically store assets
+inside respective `<root-dir>/cache` and  `<root-dir>/cache` directories. This
+can be overridden using the [`--assets-dir <dir>`](arg-assets-dir) or
+[`RELENG_ASSETS_DIR`](env-releng-assets-dir) environment variable, if a user
+wishes to store content on a different path/partition. While these overrides
+can help, users managing multiple releng-tool projects will need to tailor a
+specific asset directory value for each project they wish to build. To help
+avoid this, this environment variable can be used.
+
+When configuring this option, the default asset folder for projects will be
+set to the provided container directory along with a project's root directory
+name:
+
+```none
+$RELENG_GLOBAL_ASSETS_CONTAINER_DIR/<root-directory-name>
+```
+
+This allows a user to build multiple releng-tool projects with asset data
+placed inside a common directory path without needing to explicitly configure
+a specific asset directory each project's build.
+
+For example, if a user stores multiple projects inside a `~/projects/` path
+and configures this option to the path `/mnt/releng-assets`:
+
+```
+export RELENG_GLOBAL_ASSETS_CONTAINER_DIR=/mnt/releng-assets
+```
+
+The following folder structure should be expected:
+
+```none
+├── usr/
+│   └── home/
+│       └── myuser/
+│           └── projects/
+│               ├── my-project-a/
+│               │   ├── ...
+│               │   └── releng-tool.rt
+│               └── my-project-b/
+│                   ├── ...
+│                   └── releng-tool.rt
+└── mnt/
+    └── releng-assets/
+        ├── my-project-a/
+        │   ├── cache/
+        │   │   └── ...
+        │   └── dl/
+        │       └── ...
+        └── my-project-b/
+            ├── cache/
+            │   └── ...
+            └── dl/
+                └── ...
+```
 
 (env-releng-global-out-container-dir)=
 ### `RELENG_GLOBAL_OUTPUT_CONTAINER_DIR=<dir>`
