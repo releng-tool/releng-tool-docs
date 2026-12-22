@@ -121,7 +121,7 @@ The installation stage can be skipped by configuring
 (pkg-opt-cargo-build-defs)=
 :::{include} _pkg-build-defs.md
 :::
-:::{include} _pkg-build-defs-example-dentry.md
+:::{include} _pkg-build-defs-example-default.md
 :::
 
 (pkg-opt-cargo-build-env)=
