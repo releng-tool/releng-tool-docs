@@ -195,7 +195,7 @@ See also [licenses](licenses).
 
 Number of calculated jobs to allow at a given time. Unless explicitly set
 by a system builder on the command line, the calculated number of jobs
-should be equal to the number of physical cores on the host. When building
+should be equal to the number of logical cores on the host. When building
 a specific package and the package overrides the number of jobs to use,
 the [package-defined count](pkg-opt-fixed-jobs) will be used instead. This
 configuration will always be a value of at least one (`1`).
