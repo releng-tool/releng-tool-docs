@@ -131,24 +131,33 @@ latex_elements = {
         \vspace*{\stretch{1.0}}
         \end{titlepage}
     ''',
-    # disable hyphenation
-    # disable justified text
-    # remove italics from links
-    # color tweaks
-    # new page for each section
     'preamble': r'''
+        % support datetime logic for title page
         \usepackage{datetime2}
+
+        % disable hyphenation
         \usepackage[none]{hyphenat}
+
+        % disable justified text
         \usepackage[document]{ragged2e}
-        \usepackage{url}
+
+        % remove italics from links
         \def\sphinxcrossref#1{#1}
+
+        % color tweaks
+        \usepackage{url}
         \definecolor{InnerLinkColor}{rgb}{0.04,0.08,0.21}
         \definecolor{OuterLinkColor}{rgb}{0.04,0.08,0.21}
         \definecolor{TitleColor}{rgb}{0,0,0}
         \definecolor{VerbatimColor}{rgb}{0.98,0.98,0.98}
+
+        % new page for each section
         \newcommand{\sectionbreak}{\newpage}
+
         \hypersetup{
+            % ensure section names and titles both link
             linktoc=all,
+            % metadata
             pdftitle={''' + project + r''' Documentation},
             pdfauthor={''' + author + r'''},
             pdfsubject={Documenting the capabilities of releng-tool},
