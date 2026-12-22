@@ -412,6 +412,8 @@ releng_config(
 
 Where `{name}` will be replaced by the package name being fetched.
 
+See also [`LIBFOO_NO_MIRROR`](pkg-opt-no-mirror).
+
 ## Advanced options
 
 A list of more advanced configuration options are as follows:

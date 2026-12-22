@@ -302,6 +302,7 @@ Configuration options parsed by releng-tool for a package definition:
 [`LIBFOO_NEEDS`](pkg-opt-needs) = ['&lt;pkg&gt;', '&lt;pkg&gt;']
 [`LIBFOO_NETWORK_ISOLATION`](pkg-opt-network-isolation) = bool
 [`LIBFOO_NO_EXTRACTION`](pkg-opt-no-extraction) = bool
+[`LIBFOO_NO_MIRROR`](pkg-opt-no-mirror) = bool
 [`LIBFOO_LICENSE`](pkg-opt-license) = '&lt;license&gt;' or ['&lt;license&gt;', '&lt;license&gt;']
 [`LIBFOO_LICENSE_FILES`](pkg-opt-license-files) = '&lt;file&gt;' or ['&lt;file&gt;', '&lt;file&gt;']
 [`LIBFOO_ONLY_DEVMODE`](pkg-opt-only-devmode) = bool, '&lt;mode&gt;' or ['&lt;mode&gt;']

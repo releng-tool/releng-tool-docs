@@ -551,6 +551,20 @@ copy of the project's license file. Specifying `LIBFOO_LICENSE_FILES` for
 projects with the no-extraction flag enabled will result in a warning. By
 default, this option is disabled with a value of `False`.
 
+(pkg-opt-no-mirror)=
+## `LIBFOO_NO_MIRROR`
+
+:::{versionadded} 4.4
+:::
+
+Flag value to indicate that a package should always fetch from its configured
+site ([`LIBFOO_SITE`](pkg-opt-site)) even if [`url_mirror`](conf-url-mirror)
+is configured.
+
+```python
+LIBFOO_NO_MIRROR = True
+```
+
 (pkg-opt-only-devmode)=
 ## `LIBFOO_ONLY_DEVMODE`
 
