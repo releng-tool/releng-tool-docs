@@ -19,7 +19,7 @@ $ cd my-project/
 ```
 
 Inside the `liba` package, a package definition and script-based files will
-be created. First, build the package definition `my-project/liba/liba.rt` with
+be created. First, build the package definition `package/liba/liba.rt` with
 the following contents:
 
 ```python
@@ -27,21 +27,21 @@ LIBA_VERSION = '1.0.0'
 ```
 
 Next, create a build script for the `liba` project
-`my-project/liba/liba-build.rt` with the following contents:
+`package/liba/liba-build.rt` with the following contents:
 
 ```python
 print('invoked liba package build stage')
 ```
 
 Repeat the same steps for the `program-b` package with the file
-`my-project/program-b/program-b.rt` containing:
+`package/program-b/program-b.rt` containing:
 
 ```python
 PROGRAM_B_NEEDS = ['liba']
 PROGRAM_B_VERSION = '2.1.0'
 ```
 
-And `my-project/program-b/program-b-build.rt` containing:
+And `package/program-b/program-b-build.rt` containing:
 
 ```python
 print('invoked program-b package build stage')

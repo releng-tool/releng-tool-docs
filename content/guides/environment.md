@@ -250,7 +250,7 @@ does not adjust the value of `PKG_BUILD_BASE_DIR`.
 For example, for a package `test`, the package build base directory may be:
 
 ```none
-<root>/build/test-1.0
+<root>/output/build/test-1.0
 ```
 
 See also [`PKG_BUILD_DIR`](env-pkg-build-dir).
@@ -266,21 +266,21 @@ working directory for package stages (e.g. configuration, build, etc.).
 
 
 ```none
-<root>/build/<pkg-name>[-<pkg-version>]
+<root>/output/build/<pkg-name>[-<pkg-version>]
 ```
 
 For example, for a package `test` with a version set (e.g.
 `PKG_VERSION='1.0'`), the package build directory may be:
 
 ```none
-<root>/build/test-1.0
+<root>/output/build/test-1.0
 ```
 
 If [`PKG_VERSION`](env-pkg-version) is not configured, the package build
 directory may be:
 
 ```none
-<root>/build/test
+<root>/output/build/test
 ```
 
 If [`LIBFOO_BUILD_SUBDIR`](pkg-opt-build-subdir) is configured, the
@@ -288,7 +288,7 @@ sub-directory path will be appended. For example:
 
 ```none
 # LIBFOO_BUILD_SUBDIR='subdir/subdir2'
-<root>/build/test/subdir/subdir2
+<root>/output/build/test/subdir/subdir2
 ```
 
 See also [`PKG_BUILD_BASE_DIR`](env-pkg-build-base-dir) and
@@ -305,7 +305,7 @@ The directory for where a package's build output will be stored.
 For example, for a package `test`, the package build output directory may be:
 
 ```none
-<root>/build/test-1.0/releng-output
+<root>/output/build/test-1.0/releng-output
 ```
 
 See also [`PKG_BUILD_DIR`](env-pkg-build-dir).
@@ -344,7 +344,7 @@ For example, if a package defines a site `https://www.example.com/test.tgz`,
 the resulting cache file may be:
 
 ```none
-<root>/output/dl/test-1.0.tgz
+<root>/dl/test-1.0.tgz
 ```
 
 (env-pkg-defdir)=
@@ -1244,7 +1244,7 @@ This environment variable is always ignored when either the
 
 Configures a "global" container directory used to hold the cache and
 download contents of releng-tool projects. Projects will typically store assets
-inside respective `<root-dir>/cache` and  `<root-dir>/cache` directories. This
+inside respective `<root-dir>/cache` and  `<root-dir>/dl` directories. This
 can be overridden using the [`--assets-dir <dir>`](arg-assets-dir) or
 [`RELENG_ASSETS_DIR`](env-releng-assets-dir) environment variable, if a user
 wishes to store content on a different path/partition. While these overrides

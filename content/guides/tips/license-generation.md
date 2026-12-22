@@ -10,4 +10,4 @@ releng-tool licenses
 ```
 
 License information can then be found in the root directory's
-`<root>/licenses` folder.
+`<root>/output/licenses` folder.

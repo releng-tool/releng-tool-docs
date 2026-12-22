@@ -48,7 +48,7 @@ $ ./relocate-sdk.sh
 Verify the ability to invoke GCC from the toolchain installation:
 
 ```shell-session
-$ /opt/aarch64--glibc--stable-2022.08-1/bin/aarch64-linux-gcc --version
+$ /opt/aarch64--glibc--stable-2026.08-1/bin/aarch64-linux-gcc --version
 aarch64-linux-gcc.br_real (Buildroot 2021.11-4428-g6b6741b) 11.3.0
 Copyright (C) 2021 Free Software Foundation, Inc.
 This is free software; see the source for copying conditions.  There is NO
@@ -94,7 +94,7 @@ releng_config(
 )
 
 # location of the toolchain to use
-MY_TOOLCHAIN_ROOT = '/opt/aarch64--glibc--stable-2022.08-1'
+MY_TOOLCHAIN_ROOT = '/opt/aarch64--glibc--stable-2026.08-1'
 MY_TOOLCHAIN_SYSROOT = releng_join(
     MY_TOOLCHAIN_ROOT, 'aarch64-buildroot-linux-gnu/sysroot')
 
@@ -145,7 +145,7 @@ definitions/hashes for each package.
 
 ## The libnl package
 
-Update the `libnl` package definition (`my-tc-project/libnl/libnl.rt`) with
+Update the `libnl` package definition (`package/libnl/libnl.rt`) with
 the following contents:
 
 ```python
@@ -227,7 +227,7 @@ changes between versions.
 
 ## The ncurses package
 
-Update the `ncurses` package definition (`my-tc-project/ncurses/ncurses.rt`)
+Update the `ncurses` package definition (`package/ncurses/ncurses.rt`)
 with the following contents:
 
 ```python
@@ -289,7 +289,7 @@ provide a hash of the license document.
 
 ## The htop package
 
-Update the `htop` package definition (`my-tc-project/htop/htop.rt`) with the
+Update the `htop` package definition (`package/htop/htop.rt`) with the
 following contents:
 
 ```python

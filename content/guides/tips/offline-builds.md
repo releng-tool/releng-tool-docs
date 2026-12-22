@@ -7,7 +7,7 @@ releng-tool fetch
 ```
 
 Package content will be downloaded into the respective `dl/` or `cache/`
-folders into the output directory. Future builds for the project should no
+folders into the root directory. Future builds for the project should no
 longer need external access until these folders are removed.
 
 :::{note}

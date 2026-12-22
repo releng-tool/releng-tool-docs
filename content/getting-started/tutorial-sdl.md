@@ -151,7 +151,7 @@ Git repository. To simplify this tutorial, we will utilize a `local` VCS
 type (typically used for interim development) to help demonstrate the
 sample project.
 
-Create a package definition `my-sdl-project/sample/sample.rt` with the
+Create a package definition `package/sample/sample.rt` with the
 following contents:
 
 ```python
