@@ -1448,6 +1448,19 @@ $env:RELENG_IGNORE_UNKNOWN_ARGS=1
 
 See also the [`--relaxed-args` argument](arg-relaxed-args).
 
+(env-releng-images-dir)=
+### `RELENG_IMAGES_DIR=<dir>`
+
+:::{versionadded} 0.13
+:::
+
+Configures the images directory to use. By default, the images directory used is
+configured to `<root>/output/images`. If a user does not override an images
+directory using the [`--images-dir` argument](arg-images-dir), the
+`RELENG_IMAGES_DIR` option can be used to override this location.
+
+See also [`IMAGES_DIR`](env-images-dir).
+
 (env-releng-lint-max-version)=
 ### `RELENG_LINT_MAX_VERSION=<version>`
 
@@ -1476,19 +1489,6 @@ $env:RELENG_LINT_MAX_VERSION=3.0
 The version provided maps to the version of a target releng-tool release.
 
 See also [Linting](linting) and [`lint_max_version`](conf-lint-max-version).
-
-(env-releng-images-dir)=
-### `RELENG_IMAGES_DIR=<dir>`
-
-:::{versionadded} 0.13
-:::
-
-Configures the images directory to use. By default, the images directory used is
-configured to `<root>/output/images`. If a user does not override an images
-directory using the [`--images-dir` argument](arg-images-dir), the
-`RELENG_IMAGES_DIR` option can be used to override this location.
-
-See also [`IMAGES_DIR`](env-images-dir).
 
 (env-releng-print-versions-at-end)=
 ### `RELENG_PRINT_VERSIONS_AT_END=1`
