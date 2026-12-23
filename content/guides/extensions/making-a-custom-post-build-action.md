@@ -19,7 +19,7 @@ This is an extension example for the following use case:
 
 ## Creating the post-build action extension
 
-A first step is to setup the initial file structure for the extension. Assuming
+A first step is to set up the initial file structure for the extension. Assuming
 there exists a checked out releng-tool project (`my-releng-tool-project`) to
 be tested against, create a new extension folder named `my-awesome-extension`
 alongside the releng-tool project(s):

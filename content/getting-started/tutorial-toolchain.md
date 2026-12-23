@@ -82,7 +82,7 @@ package, dependencies and project configuration:
 
 ## The configuration
 
-The first changes we will make to our releng-tool project is to define the
+The first change we will make to our releng-tool project is to define the
 specifics of the project configuration in `releng-tool.rt`. Apply the
 following contents to the configuration:
 

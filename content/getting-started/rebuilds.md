@@ -26,7 +26,7 @@ each package will go through their respective stages:
 1. Building
 1. Installation
 
-While a package may not take advantage of each stage, the releng-tool will
+While a package may not take advantage of each stage, releng-tool will
 step through each stage to track its progress. Due to the vast number of
 ways a package can be defined, the ability for releng-tool to determine
 when a previously executed stage is "stale" is non-trivial. Instead of

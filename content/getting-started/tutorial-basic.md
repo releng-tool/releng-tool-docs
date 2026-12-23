@@ -5,8 +5,8 @@
 # Tutorial "Basic packages"
 
 This tutorial shows an example using very simple script-based packages.
-This example will make a project with two packages, setup a dependency
-between them and setup scripts to help show a developer how packages are
+This example creates a project with two packages, sets up a dependency
+between them and sets up scripts to help show a developer how packages are
 processed.
 
 To start, make a new folder for the project, folders for each package and
