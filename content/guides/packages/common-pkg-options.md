@@ -50,15 +50,6 @@ developers applicable licenses for a given package.
 It is recommended to use [SPDX registered licenses][spdx-licenses].
 
 ```python
-LIBFOO_LICENSE = [
-    'GPL-2.0-only',
-    'MIT',
-]
-```
-
-Or:
-
-```python
 LIBFOO_LICENSE = 'GPL-2.0-or-later WITH Bison-exception-2.2'
 ```
 
@@ -68,26 +59,34 @@ Or:
 LIBFOO_LICENSE = 'LicenseRef-MyCompanyLicense'
 ```
 
+Or:
+
+```python
+LIBFOO_LICENSE = [
+    'GPL-2.0-only',
+    'MIT',
+]
+```
+
 See also [`LIBFOO_LICENSE_FILES`](pkg-opt-license-files).
 
 (pkg-opt-license-files)=
 ## `LIBFOO_LICENSE_FILES`
 
 A string or list of strings identifying the license files found inside the
-package sources which typically would match up to the defined `LICENSE`
-entries (respectively).
+package sources.
+
+```python
+LIBFOO_LICENSE_FILES = 'LICENSE'
+```
+
+Or:
 
 ```python
 LIBFOO_LICENSE_FILES = [
     'LICENSE.GPLv2',
     'LICENSE.MIT',
 ]
-```
-
-Or:
-
-```python
-LIBFOO_LICENSE_FILES = 'LICENSE'
 ```
 
 See also [`LIBFOO_LICENSE`](pkg-opt-license).
