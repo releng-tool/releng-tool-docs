@@ -40,7 +40,7 @@ clean state.
 LIBFOO_DEVMODE_IGNORE_CACHE = True
 ```
 
-By default, this option is not defined and results can vary based off the site
+By default, this option is not defined and results can vary based on the site
 type being fetched. In most cases, fetch operations will treat the default case
 of this option as disabled (`False`). DVCS site types may elect to enable this
 option by default (`True`) if the target revision is a branch.
@@ -670,8 +670,7 @@ See also [`PREFIX`](env-prefix) and [`sysroot_prefix`](conf-sysroot-prefix).
 Specifies a revision value for a package. When a package fetches content
 using source management tools, the revision value is used to determine
 which sources should be acquired (e.g. a tag). If a revision is not
-defined package, a package will use the configured
-[`LIBFOO_VERSION`](pkg-opt-version).
+defined, a package will use the configured [`LIBFOO_VERSION`](pkg-opt-version).
 
 ```python
 LIBFOO_REVISION = 'libfoo-v2.1'
@@ -679,7 +678,7 @@ LIBFOO_REVISION = 'libfoo-v2.1'
 
 For users planning to take advantage of
 [development mode](/guides/development-mode) capabilities, multiple
-revisions can be configured based off the mode:
+revisions can be configured based on the mode:
 
 ```python
 LIBFOO_REVISION = {
@@ -735,7 +734,7 @@ set the VCS type.
 
 Explicitly sets the version control system type to use when acquiring
 sources. releng-tool attempts to automatically determine the VCS type of
-a package based off a [`LIBFOO_SITE`](pkg-opt-site) value. In some
+a package based on a [`LIBFOO_SITE`](pkg-opt-site) value. In some
 scenarios, a site value may be unable to specify a desired prefix/postfix.
 A developer can instead explicitly set the VCS type to be used no matter
 what the site value is configured as.
@@ -765,7 +764,7 @@ type, the extension type can be set in this option.
 
 For users planning to take advantage of
 [development mode](/guides/development-mode) capabilities with mode-specific
-sites, users can provide an explicit VCS type based off a configured mode:
+sites, users can provide an explicit VCS type based on a configured mode:
 
 ```python
 LIBFOO_VCS_TYPE = {

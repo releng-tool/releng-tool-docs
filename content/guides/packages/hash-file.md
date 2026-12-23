@@ -18,7 +18,7 @@ It is recommended that:
 - Any URL-based site asset have a hash entry defined for the asset (to ensure
   the package sources are not corrupted or have been unexpectedly replaced).
 - A hash entry should exist for license files (additional sanity check if a
-  package's license has change).
+  package's license has changed).
 
 To create a hash file for a package, add a `<my-package>.hash` file
 inside the package's directory. For example, for a `libfoo` package, the
@@ -50,7 +50,7 @@ Comments are permitted in the file. Lines leading with a `#` character or
 inlined leading `#` character after a whitespace character will be ignored.
 
 Supported hash types will vary on the Python interpreter [^hashlib] used.
-Typically, this include FIPS secure hash algorithms (e.g. `sha1`,
+Typically, this includes FIPS secure hash algorithms (e.g. `sha1`,
 `sha224`, `sha256`, `sha384` and `sha512`) as well as (but not
 recommended) RSA'S MD5 algorithm. For hash algorithms requiring a key length,
 a user can define a hash entry using the format `<hash-type>:<key-length>`.

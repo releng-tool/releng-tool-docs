@@ -19,7 +19,7 @@ The following cleaning-related actions are supported:
 
 The list is ordered by how much cleaning is performed.
 
-Cleaning operations will remove files based off the configured root and output
+Cleaning operations will remove files based on the configured root and output
 directory. If an output directory is provided (i.e. `--out-dir <dir>`)
 during a clean event, select folders inside this directory will be removed
 instead of the output directory (if any) found in the root directory.

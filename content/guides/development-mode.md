@@ -63,7 +63,7 @@ $ releng-tool -D develop
 
 This package would use the `main` branch instead.
 
-Projects can also target specific sites based off the development mode. This
+Projects can also target specific sites based on the development mode. This
 can be useful if a package uses a built archive for a stable release, but
 having development sources fetched from a repository. For example:
 

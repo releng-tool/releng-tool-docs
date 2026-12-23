@@ -158,7 +158,7 @@ releng-tool libfoo-fetch --force
 ## Automatically re-fetch development branches
 
 When operating in [development mode](/guides/development-mode) where a
-package has a development-specific source based off a branch, it may be
+package has a development-specific source based on a branch, it may be
 preferred to always ensure the most recent sources are fetched. For
 example, consider `libfoo` with a development revision `main`:
 

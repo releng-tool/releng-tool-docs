@@ -8,7 +8,7 @@ This is to help packages find dependencies using find operations using
 ["Config" mode][cmake-cfg-mode].
 
 While the use of this configuration should work for most scenarios, it may
-be problematic for project's using CMake toolchain definitions with
+be problematic for projects using CMake toolchain definitions with
 cross-compiling considerations. For example, a toolchain configuration may setup
 [`CMAKE_FIND_ROOT_PATH_MODE_PROGRAM`][cmake-find-root-path-mode-program] to not
 be `NEVER`. In turn, if a package is aimed to be cross-compiled and find

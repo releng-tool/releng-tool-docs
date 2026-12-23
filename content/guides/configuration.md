@@ -429,7 +429,7 @@ A transform for cache extension interpreting. This is an advanced
 configuration and is not recommended for use except for special use cases
 outlined below.
 
-When releng-tool fetches assets from remote sites, the site value can used
+When releng-tool fetches assets from remote sites, the site value can be used
 to determine the resulting filename of a cached asset. For example,
 downloading an asset from `https://example.org/my-file.tgz`, the locally
 downloaded file will result in a `.tgz` extension. However, not all defined
@@ -737,7 +737,7 @@ releng_config(
 )
 ```
 
-The version of which Visual Studio application it used is determined with
+The version of which Visual Studio application is used is determined with
 the help of [Visual Studio Locator][vswhere] (vswhere). By default, the
 newest version of Visual Studio and the most recent installed version is
 used (assuming the installation includes a `VsDevCmd.bat` script).

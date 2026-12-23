@@ -11,7 +11,7 @@ releng-tool now populates `CMAKE_FIND_ROOT_PATH` and
 releng-tool now populates `CMAKE_PREFIX_PATH`.
 :::
 :::{versionchanged} 4.2
-releng-tool default enables `CMAKE_EXPORT_COMPILE_COMMANDS`.
+releng-tool now default enables `CMAKE_EXPORT_COMPILE_COMMANDS`.
 :::
 
 A CMake package provides support for processing a [CMake][cmake] supported
