@@ -9,8 +9,8 @@ configurations to perform similar actions as extensions can.
 
 A releng-tool project can use an extension by registering the extension name
 in the `extensions` configuration option inside the project configuration
-(`releng`). For example, to load an extension `my_awesome_extension` into
-releng-tool, the following can be defined:
+(`releng-tool.rt`). For example, to load an extension `my_awesome_extension`
+into releng-tool, the following can be defined:
 
 ```python
 releng_config(
