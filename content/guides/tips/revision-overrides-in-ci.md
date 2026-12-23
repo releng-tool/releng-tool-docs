@@ -46,7 +46,7 @@ will use its existing revision in the package definition.
 
 This can be demonstrated in a shell as follows:
 
-````{tab} Linux/OS X
+````{tab} Linux/macOS
 ```shell-session
 $ export LIBA_FORCE_REVISION=v2.3.4
 $ export MY_APP_FORCE_REVISION=feature/new-stuff

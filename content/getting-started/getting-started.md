@@ -7,7 +7,7 @@ of creating release artifacts for a project.
 releng-tool is built on Python. Package configurations, scripts, etc. are
 Python-compatible scripts, which releng-tool accepts for processing
 configuration files and invoking other tools on a host system. While
-releng-tool supports running on various host systems (e.g. Linux, OS X,
+releng-tool supports running on various host systems (e.g. Linux, macOS,
 Windows, etc.), this guide will primarily show examples following a
 POSIX-styled file system.
 

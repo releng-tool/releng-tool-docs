@@ -14,7 +14,7 @@ projects to ensure the resulting files can run on a desired target.
 
 This tutorial shows an example of creating a [Simple DirectMedia Layer][sdl]
 (SDL) sample project, utilizing CMake, which can be built on various
-platforms (Linux, OS X or Windows). Users of this tutorial can use any
+platforms (Linux, macOS or Windows). Users of this tutorial can use any
 platform they desire (commands may vary).
 
 ## Preparing
@@ -446,7 +446,7 @@ generating license information...
 
 With the project built, we will run the recently created SDL application
 to verify our initial releng-tool project definitions. With Linux or
-OS X, navigate to the target directory's bin path and invoke the created
+macOS, navigate to the target directory's bin path and invoke the created
 sample application:
 
 ```shell-session
@@ -460,7 +460,7 @@ explorer and double-click the `sample.exe` executable.
 In all cases, a window should be presented with the releng-tool logo:
 
 ![Sample Linux](assets/sdl/sdl-sample-linux.png)
-![Sample OS X](assets/sdl/sdl-sample-osx.png)
+![Sample macOS](assets/sdl/sdl-sample-osx.png)
 ![Sample Windows](assets/sdl/sdl-sample-win32.png)
 
 This concludes this tutorial.

@@ -5,7 +5,7 @@
 releng-tool will default generate Xmake dependency folders for configured
 modes. This involves detecting available targets of a package, along with
 knowing the mode, to generate these folders. This is performed since in
-some environment (e.g. OS X), it has been observed that dependencies may
+some environments (e.g. macOS), it has been observed that dependencies may
 fail to install when Xmake believes the parent folder of a dependency exists
 but does not.
 

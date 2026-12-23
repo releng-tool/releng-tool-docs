@@ -176,7 +176,7 @@ releng-tool <version>
 ````
 `````
 
-````{tab} OS X
+````{tab} macOS
 From a terminal, invoke the following commands if using `pipx`:
 
 ```shell-session
