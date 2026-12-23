@@ -149,7 +149,7 @@ releng_config(
     environment={
         'MY_ENV_1': 'First example',
         'MY_ENV_2': 'Another example',
-    }.
+    },
 )
 ```
 
