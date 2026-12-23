@@ -38,7 +38,7 @@ alongside the releng-tool project:
 ├── my-awesome-extension/
 │   ├── my_awesome_extension/
 │   │   ├── __init__.py
-│   │   └── MyAwesomePackageType.py
+│   │   └── mapt.py
 │   ├── LICENSE
 │   ├── README.md
 │   ...
@@ -69,7 +69,7 @@ definition will be created/used to handle various stages of a package.
 All extension package types must be prefixed with `ext-`.
 :::
 
-For `MyAwesomePackageType.py`, add the following contents:
+For `mapt.py`, add the following contents:
 
 ```python
 class MyAwesomePackageType:
@@ -140,8 +140,7 @@ installing libfoo...
 
 With the extension being triggered at expected locations, we can now provide
 implementation for these hooks to trigger the required `prepare` and `build`
-scripts. The following steps will edit the existing
-`MyAwesomePackageType.py` file.
+scripts. The following steps will edit the existing `mapt.py` file.
 
 First, add some utility calls for the upcoming implementation:
 

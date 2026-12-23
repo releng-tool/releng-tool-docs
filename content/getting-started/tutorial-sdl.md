@@ -35,7 +35,7 @@ uses the SDL library.
 ## The libsdl package
 
 Inside the `libsdl` package, create a package definition
-`my-project/package/libsdl/libsdl.rt` with the following contents:
+`my-sdl-project/package/libsdl/libsdl.rt` with the following contents:
 
 ```python
 LIBSDL_LICENSE = 'Zlib'
