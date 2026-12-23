@@ -177,21 +177,12 @@ releng-tool <version>
 `````
 
 ````{tab} macOS
-From a terminal, invoke the following commands if using `pipx`:
+From a terminal, invoke the following commands:
 
 ```shell-session
 $ brew install pipx
 $ pipx ensurepath
 $ pipx install releng-tool
-$ releng-tool --version
-releng-tool <version>
-```
-
-Or, if using `pip`:
-
-```shell-session
-$ sudo easy_install pip
-$ sudo pip install -U releng-tool
 $ releng-tool --version
 releng-tool <version>
 ```
