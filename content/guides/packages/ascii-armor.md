@@ -27,5 +27,5 @@ the following would be expected:
 ```
 
 Verification is performed using the host system's `gpg`. For
-verification's to succeed, the system must already have the required
+verification to succeed, the system must already have the required
 public keys registered.

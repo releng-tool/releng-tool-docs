@@ -578,7 +578,7 @@ developer wishes to introduce a new package that is aimed for development,
 they may use various conditionals to avoid enabling a package in the main
 pipeline.
 
-This option aims to make a developers life a bit more flexible by allowing a
+This option aims to make a developer's life a bit more flexible by allowing a
 package to be excluded even if registered in the package chain. This can
 allow a project to easily prepare for a future package integration with a
 single flag until the primary build is ready to enable the new package. By
@@ -637,7 +637,7 @@ LIBFOO_PREEXTRACT = True
 Ideally, package configurations can utilize [`LIBFOO_NEEDS`](pkg-opt-needs) to
 manage the order of processed packages. However, in the scenario where package
 dependencies result in a cyclic dependency, releng-tool will report an error
-since a known dependency order is require for a consistent build pipeline.
+since a known dependency order is required for a consistent build pipeline.
 
 In situations where two or more packages do depend on each other, developers
 can utilize this pre-extraction flag to hint that packages should already be
