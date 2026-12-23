@@ -40,7 +40,7 @@ extraction and patching stages in order to prevent undesired manipulation
 of developer-prepared sources. Another consideration to note is the use
 of clean operators while in local-sources mode. Continuing with the above
 example, if a user invokes `releng-tool liba-clean`, the operation will
-not remove the `<root>/../liba` folder. Responsibility to managing a
+not remove the `<root>/../liba` folder. Responsibility for managing a
 clean `liba` package will be left with the user.
 
 To enable local-sources mode, invoking `releng-tool` with the

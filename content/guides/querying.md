@@ -3,8 +3,8 @@
 :::{versionadded} 4.4
 :::
 
-The releng-tool application provides the ability to query for information about
-a configured state. Query requests can be used to fetch for information such
+The releng-tool application provides the ability to query information about
+a configured state. Query requests can be used to fetch information such
 as output directories for a project or a specific package.
 
 A user can output all queryable information using:

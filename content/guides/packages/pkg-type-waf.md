@@ -125,7 +125,7 @@ The installation stage can be skipped by configuring
 Specifies whether the Waf package should skip an attempt to invoke the
 install command. Ideally, projects can support an install invoke to help
 install files into a target (or staging) environment. Not all Waf projects
-may support an install stage, or there can be cases where installation stage
+may support an install stage, or there can be cases where the installation stage
 for a package to fail due to issues with some host environments. A developer
 can specify this no-install flag to skip a Waf-driven install request and
 manage installation actions through other means (such as post-processing).

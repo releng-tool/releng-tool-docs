@@ -12,7 +12,7 @@ a build. Typically, a project would configure/use toolchains to build
 projects to ensure the resulting files can run on a desired target.
 ```
 
-This tutorial shows an example creating a [Simple DirectMedia Layer][sdl]
+This tutorial shows an example of creating a [Simple DirectMedia Layer][sdl]
 (SDL) sample project, utilizing CMake, which can be built on various
 platforms (Linux, OS X or Windows). Users of this tutorial can use any
 platform they desire (commands may vary).
@@ -455,7 +455,7 @@ $ LD_LIBRARY_PATH=../lib ./sample
 ```
 
 With Windows, users can navigate to `output/target/bin` using the file
-explorer and click-open the `sample.exe` executable.
+explorer and double-click the `sample.exe` executable.
 
 In all cases, a window should be presented with the releng-tool logo:
 

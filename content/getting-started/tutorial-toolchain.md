@@ -4,7 +4,7 @@
 
 # Tutorial "A toolchain example"
 
-This tutorial shows an example creating an application using a
+This tutorial shows an example of creating an application using a
 pre-built toolchain. In this example, we will use a pre-built toolchain
 which (in theory) has been used to prepare a Linux image for an embedded
 device. With the same toolchain, we can define a releng-tool project that

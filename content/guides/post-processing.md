@@ -13,7 +13,7 @@ support for a specific package, see
 
 ```{admonition} Prospect
 At this time, releng-tool supports only post-build scripts. It is planned to
-introduced support for some image-related helpers (i.e. package helpers).
+introduce support for some image-related helpers (i.e. package helpers).
 This may introduce a reserved `releng-tool-post-image.rt` script in
 future releases.
 ```

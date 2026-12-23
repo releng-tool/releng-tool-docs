@@ -1,9 +1,9 @@
 # Prelude
 
-A releng-tool project can define multiple packages, each can be based on
-different languages, configured to use custom toolchains and more. Every
+A releng-tool project can define multiple packages, each of which can be based 
+on different languages, configured to use custom toolchains and more. Every
 package has multiple stages (such as fetching, configuring, building, etc.)
-which can help contribute to a target sysroot. Once all packages are
+that help contribute to a target sysroot. Once all packages are
 processed, the target sysroot can be packaged for distribution.
 
 The following outlines the common directory/file locations for a releng-tool

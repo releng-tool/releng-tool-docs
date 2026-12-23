@@ -25,7 +25,7 @@ LIBFOO_CONF_DEFS = {
 ```
 
 However, if multiple packages are a concern for a project, developers may
-utilizes this quirk to disable this feature. The feature can be disabled using
+utilize this quirk to disable this feature. The feature can be disabled using
 the `releng.cmake.disable_default_prefix` quirk using the command line:
 
 ```

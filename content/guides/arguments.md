@@ -776,7 +776,7 @@ Triggers a forced request for the releng-tool invoke. This entails:
   been made.
 - If an explicit fetch request is made ([`fetch`](action-fetch) or
   [`<pkg>-fetch`](action-pkg-fetch)), any packages which cache to a file
-  will have their cache files deleted to be re-fetched.
+  will have their cache files deleted before being re-fetched.
 
 See also [`RELENG_FORCE`](env-releng-force).
 

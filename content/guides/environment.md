@@ -1214,7 +1214,7 @@ $env:RELENG_DELAYED_START=1
 ````
 
 This is to help users perform active inspections of used revisions, allowing
-easy active log reading before packages may trigger extensive log messages.
+easier log inspection before packages may trigger extensive log messages.
 Execution is delayed ten (10) seconds.
 
 (env-releng-dl-dir)=

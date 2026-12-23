@@ -4,7 +4,7 @@
 :::
 
 Developers can configure projects to run in a network isolation mode for
-non-fetch stages. This helps promote the use of using only fetch-related
+non-fetch stages. This helps promote using only fetch-related
 stages to acquire remote sources, and help support capabilities such as
 [offline builds](tips/offline-builds).
 

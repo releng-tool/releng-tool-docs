@@ -159,7 +159,7 @@ See also the [`sbom`](action-sbom) action.
 Specifies a filename extension for the package. A package may be cached inside
 the download directory to be used when the extraction phase is invoked.
 releng-tool attempts to determine the most ideal extension for this cache file;
-however some cases the detected extension may be incorrect. To deal with this
+however in some cases the detected extension may be incorrect. To deal with this
 situation, a developer can explicitly specify the extension value using this
 option.
 
@@ -544,7 +544,7 @@ LIBFOO_NO_EXTRACTION = True
 Limitations exist when using the `LIBFOO_NO_EXTRACTION` option. Since
 releng-tool will not be used to extract a package's archive (if any), hash
 entries for files found inside the archive cannot be checked against. If
-any files other than the archive itself is listed, releng-tool will stop
+any files other than the archive itself are listed, releng-tool will stop
 processing due to a hash check failure. In addition, since releng-tool does
 not have the extracted contents of an archive, it is unable to acquire a
 copy of the project's license file. Specifying `LIBFOO_LICENSE_FILES` for

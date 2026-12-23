@@ -1,7 +1,7 @@
 # Package post-processing
 
 ```{note}
-This page is about package-specific post-processing. If looking for
+This section is about package-specific post-processing. If looking for
 post-processing support for an entire project, see
 [project post-processing](/guides/post-processing).
 ```

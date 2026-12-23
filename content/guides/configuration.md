@@ -306,7 +306,7 @@ Also consider:
   [`LIBFOO_VERSION`](pkg-opt-version) or [`LIBFOO_REVISION`](pkg-opt-revision))
   takes precedence over revision values defined by this configuration option.
 - If this option is used and a revision is not defined for a package, packages
-  will use their standard way to resolving a revision.
+  will use their standard way of resolving a revision.
 
 (conf-sbom-format)=
 ### `sbom_format`
