@@ -7,7 +7,8 @@ is not recommended to use these options.
 ### `LIBFOO_DEPENDENCIES`
 
 :::{deprecated} 1.3
-Packages should use [`LIBFOO_NEEDS`](pkg-opt-needs) instead.
+Packages should switch to using [`LIBFOO_NEEDS`](pkg-opt-needs) instead. This
+option is planned to be removed after a 4.4 release.
 :::
 
 List of package dependencies a given project has. If a project depends on
