@@ -251,7 +251,7 @@ if [ -z "$phase" ] || [ "$phase" == "singlehtml" ]; then
     for lang in "${languages[@]}"; do
         [[ -n "$target_lang" && "$target_lang" != "$lang" ]] && continue
 
-        lang_target_dir=$out_dir/$lang/_
+        lang_target_dir=$out_dir/$lang/_/html
         echo -e "\e[7m> building $lang (singlehtml)...\e[0m"
 
         # options
